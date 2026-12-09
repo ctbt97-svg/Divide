@@ -41,7 +41,7 @@ public class CameraController : MonoBehaviour
         
         HandleRotationCameraInput();
         
-        HandleSelectTargetInput();
+        
     }
 
     private void HandleMovementCameraInput()
@@ -51,7 +51,16 @@ public class CameraController : MonoBehaviour
         
         Vector2 inputVector = _moveAction.ReadValue<Vector2>();
         
-        Vector3 direction = new Vector3(inputVector.x, 0, inputVector.y);
+        Vector3 forward = transform.forward;
+        forward.y = 0f;
+        forward.Normalize();
+
+        Vector3 right = transform.right;
+        right.y = 0f;
+        right.Normalize();
+        
+        
+        Vector3 direction = (forward * inputVector.y) + (right * inputVector.x);
         _newPosition += direction * _moveSpeed * Time.deltaTime; 
        
         transform.position = Vector3.Lerp(transform.position, _newPosition, _moveTime * Time.deltaTime);
@@ -68,9 +77,6 @@ public class CameraController : MonoBehaviour
         transform.rotation = Quaternion.Lerp(transform.rotation, _rotation, _moveTime * Time.deltaTime);
     } 
 
-    private void HandleSelecteTargetInput()
-    {
-         if()       
-    }
+   
 
 }
