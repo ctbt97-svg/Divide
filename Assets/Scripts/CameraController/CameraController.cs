@@ -39,8 +39,6 @@ public class CameraController : MonoBehaviour
     {
         HandleMovementCameraInput();
         
-        HandleRotationCameraInput();
-        
         
     }
 
@@ -65,17 +63,7 @@ public class CameraController : MonoBehaviour
        
         transform.position = Vector3.Lerp(transform.position, _newPosition, _moveTime * Time.deltaTime);
     }
-    private void HandleRotationCameraInput()
-    {
-        float rotationInput = _customAction.ReadValue<float>();
-
-        if(rotationInput != 0)
-        {
-            _rotation *= Quaternion.Euler(-Vector3.up * rotationInput * _rotationAmount * Time.deltaTime);
-        }
-
-        transform.rotation = Quaternion.Lerp(transform.rotation, _rotation, _moveTime * Time.deltaTime);
-    } 
+    
 
    
 

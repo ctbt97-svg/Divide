@@ -97,20 +97,10 @@
                     "priority": 0
                 },
                 {
-                    "name": "Custom",
-                    "type": "Button",
-                    "id": "3c62e6c3-5823-4708-98db-856d105c1daa",
-                    "expectedControlType": "",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false,
-                    "priority": 0
-                },
-                {
-                    "name": "PlayerMovement",
-                    "type": "Button",
-                    "id": "946d588b-00a6-4f91-956b-2d40a617220e",
-                    "expectedControlType": "",
+                    "name": "Rotating",
+                    "type": "PassThrough",
+                    "id": "ce741c63-0f0d-41e0-ae90-0c2541046258",
+                    "expectedControlType": "Button",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false,
@@ -118,17 +108,6 @@
                 }
             ],
             "bindings": [
-                {
-                    "name": "",
-                    "id": "978bfe49-cc26-4a3d-ab7b-7d7a29327403",
-                    "path": "<Gamepad>/leftStick",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": ";Gamepad",
-                    "action": "Move",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
                 {
                     "name": "WASD",
                     "id": "00ca640b-d935-4593-8157-c05846ea39b3",
@@ -505,69 +484,47 @@
                 },
                 {
                     "name": "",
-                    "id": "f92a00a0-8c63-404a-9781-46eff4c10e5d",
-                    "path": "<Keyboard>/shift",
+                    "id": "b4343e58-8c39-4046-b55d-bfcc027d6f36",
+                    "path": "<Mouse>/middleButton",
                     "interactions": "",
                     "processors": "",
                     "groups": ";Keyboard&Mouse",
-                    "action": "Custom",
+                    "action": "Rotating",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
                 {
                     "name": "1D Axis",
-                    "id": "9e83cd0c-5d39-4ac9-989d-9bfb0c64e49e",
+                    "id": "c68674e6-f94d-4bfe-ae68-a6604b9a5e36",
                     "path": "1DAxis",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "Custom",
+                    "action": "Rotating",
                     "isComposite": true,
                     "isPartOfComposite": false
                 },
                 {
                     "name": "Negative",
-                    "id": "7a8e6f2c-a3fe-4bbc-8ba8-edd6d4a44fb1",
+                    "id": "c891271f-6254-43dc-bcb3-8c0a92a9619d",
                     "path": "<Keyboard>/q",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "Custom",
+                    "action": "Rotating",
                     "isComposite": false,
                     "isPartOfComposite": true
                 },
                 {
                     "name": "Positive",
-                    "id": "6b585c23-704f-4c20-994b-2654a4eb979a",
+                    "id": "21a0f0ba-a726-4177-9e5b-d3a99569bcb1",
                     "path": "<Keyboard>/e",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "Custom",
+                    "action": "Rotating",
                     "isComposite": false,
                     "isPartOfComposite": true
-                },
-                {
-                    "name": "",
-                    "id": "27c9565b-6047-4ed3-99b0-6a3f82e54ca0",
-                    "path": "<Mouse>/leftButton",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": ";Keyboard&Mouse",
-                    "action": "PlayerMovement",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "923a9b49-e648-40a7-be0d-220604d7f153",
-                    "path": "<Mouse>/rightButton",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": ";Keyboard&Mouse",
-                    "action": "PlayerMovement",
-                    "isComposite": false,
-                    "isPartOfComposite": false
                 }
             ]
         },
