@@ -11,14 +11,17 @@ public class Player : MonoBehaviour
     [SerializeField] float _acceleration = 10f;
     [SerializeField] float _deceleration = 10f;
 
+    //----------MouseSetting-----------
     [Space(10)]
     [SerializeField] float _edgeScrollingMarin = 15f;
     Vector3 _velocity = Vector3.zero;
     Vector2 _egdeScrollingInput; 
-    
-    [Header ("Orbit")]
-    [SerializeField] float _orbitSensitive = 0.5f;
-    [SerializeField] float _orbitSmoothing = 5f;
+    private bool _hasMouseMovedInGame = false;
+    private Vector2 _lastMousePos;
+
+    // [Header ("Orbit")]
+    // [SerializeField] float _orbitSensitive = 0.5f;
+    // [SerializeField] float _orbitSmoothing = 5f;
 
     [Header ("Zoom")]
     [SerializeField] float _zoomSpeed = 0.5f;
@@ -65,13 +68,10 @@ public class Player : MonoBehaviour
     private void LateUpdate()
     {
      float _deltime = Time.unscaledDeltaTime;
-        if (!Application.isEditor)
-        {
-            UpdateEdgeScrolling();
-        }  
-            
+         UpdateEdgeScrolling();
+        
         UpdateMovement(_deltime);
-        UpdateOrbit(_deltime);
+        // UpdateOrbit(_deltime);
         UpdateZoom(_deltime);
     }
 
@@ -113,26 +113,26 @@ public class Player : MonoBehaviour
     }
  
  
- private void UpdateOrbit(float _delTime )
-    {
-        Vector2 _orbitInput = _lookInput * ( _middleClickInput ? 1f : 0f);
-        _orbitInput *= _orbitSensitive;
+//  private void UpdateOrbit(float _delTime )
+//     {
+//         Vector2 _orbitInput = _lookInput * ( _middleClickInput ? 1f : 0f);
+//         _orbitInput *= _orbitSensitive;
 
-        InputAxis _horizontalAxis = _orbitalFollow.HorizontalAxis;
-        InputAxis _verticalAxis = _orbitalFollow.VerticalAxis;
+//         InputAxis _horizontalAxis = _orbitalFollow.HorizontalAxis;
+//         InputAxis _verticalAxis = _orbitalFollow.VerticalAxis;
 
-        // _horizontalAxis.Value += _orbitInput.x;
-        // _verticalAxis.Value -= _orbitInput.y;
+//         // _horizontalAxis.Value += _orbitInput.x;
+//         // _verticalAxis.Value -= _orbitInput.y;
 
-         _horizontalAxis.Value = Mathf.Lerp(_horizontalAxis.Value, _horizontalAxis.Value + _orbitInput.x, _orbitSmoothing * _delTime);
-         _verticalAxis.Value = Mathf.Lerp(_verticalAxis.Value, _verticalAxis.Value - _orbitInput.y, _orbitSmoothing * _delTime);   
+//          _horizontalAxis.Value = Mathf.Lerp(_horizontalAxis.Value, _horizontalAxis.Value + _orbitInput.x, _orbitSmoothing * _delTime);
+//          _verticalAxis.Value = Mathf.Lerp(_verticalAxis.Value, _verticalAxis.Value - _orbitInput.y, _orbitSmoothing * _delTime);   
 
-        _horizontalAxis.Value = Mathf.Clamp(_horizontalAxis.Value, _horizontalAxis.Range.x, _horizontalAxis.Range.y);
-        _verticalAxis.Value = Mathf.Clamp(_verticalAxis.Value, _verticalAxis.Range.x, _verticalAxis.Range.y);
+//         _horizontalAxis.Value = Mathf.Clamp(_horizontalAxis.Value, _horizontalAxis.Range.x, _horizontalAxis.Range.y);
+//         _verticalAxis.Value = Mathf.Clamp(_verticalAxis.Value, _verticalAxis.Range.x, _verticalAxis.Range.y);
 
-        _orbitalFollow.HorizontalAxis = _horizontalAxis;
-        _orbitalFollow.VerticalAxis = _verticalAxis;
-    }
+//         _orbitalFollow.HorizontalAxis = _horizontalAxis;
+//         _orbitalFollow.VerticalAxis = _verticalAxis;
+//     }
  
 
 private void UpdateZoom(float _delTime) 
@@ -148,12 +148,26 @@ private void UpdateZoom(float _delTime)
         axis.Value -= _currentZoomSpeed; 
         axis.Value = Mathf.Clamp(axis.Value, axis.Range.x, axis.Range.y);
         _orbitalFollow.RadialAxis = axis;
+        
     }
 
 private void UpdateEdgeScrolling()
     {
-        Vector2 _mousePos = Mouse.current.position.ReadValue();
+#if UNITY_EDITOR
+    
+    if (UnityEditor.EditorWindow.mouseOverWindow == null ||
+        UnityEditor.EditorWindow.mouseOverWindow.GetType().Name != "GameView")
+    {
+        _hasMouseMovedInGame = false;
+        return;
+    }
+#endif
         _egdeScrollingInput = Vector2.zero;
+
+         if (!Application.isFocused || Mouse.current == null) return;
+        
+        
+        Vector2 _mousePos = Mouse.current.position.ReadValue();
 
         if(_mousePos.x <= _edgeScrollingMarin)
         {
@@ -171,6 +185,13 @@ private void UpdateEdgeScrolling()
         {
             _egdeScrollingInput.y = 1f;
         }
+        Debug.Log($"mousePos = {_mousePos} | edgeInput = {_egdeScrollingInput}");
+    if (Mouse.current == null)
+{
+    Debug.LogWarning("Mouse.current is null");
+    _egdeScrollingInput = Vector2.zero;
+    return;
+}
     }
  #endregion 
 
