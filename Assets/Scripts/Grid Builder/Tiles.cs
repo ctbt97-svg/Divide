@@ -12,6 +12,12 @@ public class Tiles : MonoBehaviour , IPointerEnterHandler, IPointerExitHandler,I
 
   private Renderer _tileRenderer;
   private static Tiles _selectedTiles;
+ //--------movement range----
+ public  Movement _movementRange;
+ public bool _inMoveRange = false;
+
+
+
 
   private void Start()
   {
@@ -64,7 +70,7 @@ public void ChangeColor(Color _newColor)
     _selectedTiles = this;
     ChangeColor(_selectedColor);
 
-    FindAnyObjectByType<Movement>().HightLightMoveRange(this,FindAnyObjectByType<Player>()
+    FindAnyObjectByType<HexPathFinder>().HighLightMoveRange(this,FindAnyObjectByType<Player>()
     ._movementRange);
   }
 

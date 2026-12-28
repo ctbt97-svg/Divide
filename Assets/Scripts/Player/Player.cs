@@ -10,6 +10,7 @@ public class Player : MonoBehaviour
     [SerializeField] float _moveSpeed = 20f;
     [SerializeField] float _acceleration = 10f;
     [SerializeField] float _deceleration = 10f;
+    public Movement _movementRange;
 
     //----------MouseSetting-----------
     [Space(10)]
