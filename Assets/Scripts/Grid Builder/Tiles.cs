@@ -15,18 +15,34 @@ public class Tiles : MonoBehaviour , IPointerEnterHandler, IPointerExitHandler,I
 
   private void Start()
   {
+    if (_tileRenderer == null)
+    {
+      _tileRenderer = GetComponentInChildren<Renderer>();
+    }
+  }
+
+public void Initialize(Vector2Int gridPosition)
+  {
+    _gridPos = gridPosition;
     _tileRenderer = GetComponentInChildren<Renderer>();
+    if (_tileRenderer != null)
+    {
+      _originalColor = _tileRenderer.material.color;
+    }
   }
 
 public void ChangeColor(Color _newColor)
   {
-    _tileRenderer.material.color = _newColor; //change color
+    if (_tileRenderer != null)
+    {
+      _tileRenderer.material.color = _newColor;
+    }
   }
   public void OnPointerEnter(PointerEventData eventData)
   {
     if(_selectedTiles != this)
     {
-      ChangeColor(_highlightColor);  //selected - highlight color
+      ChangeColor(_movementRange?Color.red :_highlightColor);  //selected - highlight color
     }
   }
   public void OnPointerExit(PointerEventData eventData)
@@ -36,6 +52,8 @@ public void ChangeColor(Color _newColor)
       ChangeColor(_originalColor);  //
     }
   }
+  
+  //To do using input system to maximize click actions
   public void OnPointerDown(PointerEventData eventData)
   {
     if (_selectedTiles != null && _selectedTiles != this)
@@ -45,6 +63,9 @@ public void ChangeColor(Color _newColor)
 
     _selectedTiles = this;
     ChangeColor(_selectedColor);
+
+    FindAnyObjectByType<Movement>().HightLightMoveRange(this,FindAnyObjectByType<Player>()
+    ._movementRange);
   }
 
 }

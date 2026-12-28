@@ -9,6 +9,7 @@ public class HexGridGenerator : MonoBehaviour
 {
    [field:SerializeField] public LayerMask gridLayer { get; private set; }
    [field:SerializeField] public GridManagement hexGrid { get; private set; }
+   private readonly List<GameObject> _generatedTiles = new List<GameObject>();
    
    
    
@@ -102,5 +103,66 @@ public class HexGridGenerator : MonoBehaviour
     public void CreateHexMesh()
     {
         CreateHexMesh(hexGrid._width, hexGrid._height, hexGrid._hexSize, hexGrid.Orientation, gridLayer);
+    }
+
+    public void CreateHexMap()
+    {
+       if (hexGrid == null)
+       {
+          hexGrid = GetComponentInParent<GridManagement>();
+       }
+
+       if (hexGrid == null)
+       {
+          Debug.LogError("HexGridGenerator: Cannot generate a map without a GridManagement component.", this);
+          return;
+       }
+
+       if (hexGrid._width <= 0 || hexGrid._height <= 0 || hexGrid._hexSize <= 0f)
+       {
+          Debug.LogError("HexGridGenerator: Width, height, and hex size must all be greater than zero.", this);
+          return;
+       }
+
+       if (hexGrid._hexPrefab == null)
+       {
+          Debug.LogError("HexGridGenerator: Assign a tile prefab in GridManagement before generating the map.", this);
+          return;
+       }
+
+       ClearHexMap();
+
+       for (int z = 0; z < hexGrid._height; z++)
+       {
+          for (int x = 0; x < hexGrid._width; x++)
+          {
+             Vector3 localPosition = HexMatrixs.Center(hexGrid._hexSize, x, z, hexGrid.Orientation);
+             GameObject tileObject = Instantiate(hexGrid._hexPrefab);
+             tileObject.transform.SetParent(transform, false);
+             tileObject.transform.localPosition = localPosition;
+             tileObject.name = $"Hex {x},{z}";
+
+             Tiles tile = tileObject.GetComponent<Tiles>();
+             if (tile != null)
+             {
+                tile.Initialize(new Vector2Int(x, z));
+             }
+
+             _generatedTiles.Add(tileObject);
+          }
+       }
+    }
+
+    public void ClearHexMap()
+    {
+       for (int i = 0; i < _generatedTiles.Count; i++)
+       {
+          if (_generatedTiles[i] != null)
+          {
+             Destroy(_generatedTiles[i]);
+          }
+       }
+
+       _generatedTiles.Clear();
     }
 }

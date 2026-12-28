@@ -39,15 +39,12 @@ public class GridManagement : MonoBehaviour
                 {
                     Gizmos.DrawLine
                         (
-                          centrePoint + corners[s % 6],
-                          centrePoint + corners[(s + 1) % 6]
+                          transform.TransformPoint(centrePoint + corners[s % 6]),
+                          transform.TransformPoint(centrePoint + corners[(s + 1) % 6])
                         );
 
                 }
             }
-
-            
-
 
         }
     }

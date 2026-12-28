@@ -185,10 +185,9 @@ private void UpdateEdgeScrolling()
         {
             _egdeScrollingInput.y = 1f;
         }
-        Debug.Log($"mousePos = {_mousePos} | edgeInput = {_egdeScrollingInput}");
+        
     if (Mouse.current == null)
 {
-    Debug.LogWarning("Mouse.current is null");
     _egdeScrollingInput = Vector2.zero;
     return;
 }
