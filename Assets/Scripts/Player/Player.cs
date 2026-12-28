@@ -68,7 +68,8 @@ public class Player : MonoBehaviour
     
     private void LateUpdate()
     {
-     float _deltime = Time.unscaledDeltaTime;
+     // The first frames after loading can take seconds; cap them so the camera does not jump
+     float _deltime = Mathf.Min(Time.unscaledDeltaTime, 0.1f);
          UpdateEdgeScrolling();
         
         UpdateMovement(_deltime);
@@ -154,6 +155,8 @@ private void UpdateZoom(float _delTime)
 
 private void UpdateEdgeScrolling()
     {
+        // Reset before any early return, otherwise the last direction keeps moving the camera
+        _egdeScrollingInput = Vector2.zero;
 #if UNITY_EDITOR
     
     if (UnityEditor.EditorWindow.mouseOverWindow == null ||
@@ -163,12 +166,21 @@ private void UpdateEdgeScrolling()
         return;
     }
 #endif
-        _egdeScrollingInput = Vector2.zero;
-
          if (!Application.isFocused || Mouse.current == null) return;
         
         
         Vector2 _mousePos = Mouse.current.position.ReadValue();
+
+        // The mouse reads (0, 0) until it first moves, which would count as the bottom-left corner
+        if (!_hasMouseMovedInGame)
+        {
+            if (_mousePos == Vector2.zero || _mousePos == _lastMousePos)
+            {
+                _lastMousePos = _mousePos;
+                return;
+            }
+            _hasMouseMovedInGame = true;
+        }
 
         if(_mousePos.x <= _edgeScrollingMarin)
         {
@@ -186,9 +198,10 @@ private void UpdateEdgeScrolling()
         {
             _egdeScrollingInput.y = 1f;
         }
-        
+        //Debug.Log($"mousePos = {_mousePos} | edgeInput = {_egdeScrollingInput}");
     if (Mouse.current == null)
 {
+    //Debug.LogWarning("Mouse.current is null");
     _egdeScrollingInput = Vector2.zero;
     return;
 }
