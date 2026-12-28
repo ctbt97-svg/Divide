@@ -23170,7 +23170,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 50305ac77c805e54692cbbc729e51cc9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GridManager
-<<<<<<< Updated upstream
   _hexGrid: {fileID: 1546760825}
   _gridPref: {fileID: 1432489856574552564, guid: 95cc73adda6d2e04488de6f615f073fc, type: 3}
   _hexTileMapGenerator: {fileID: 0}
@@ -23270,14 +23269,6 @@ MonoBehaviour:
   <_hexSize>k__BackingField: 4.11
   <_hexPrefab>k__BackingField: {fileID: 1432489856574552564, guid: 95cc73adda6d2e04488de6f615f073fc, type: 3}
   <Orientation>k__BackingField: 0
-=======
-  _rows: 4
-  _colums: 10
-  _gridPref: {fileID: 1075943812980339987, guid: 81deaed52126e7b44be876ebd396a6c9, type: 3}
-  _tileSpacing: 2
-  _lightMaterial: {fileID: 2100000, guid: c2c74c42da7421a4497d9d76db553146, type: 2}
-  _darkMaterial: {fileID: 2100000, guid: 7ce9d19437aca4540ac05a80dbc32bbd, type: 2}
->>>>>>> Stashed changes
 --- !u!1001 &1547418470
 PrefabInstance:
   m_ObjectHideFlags: 0

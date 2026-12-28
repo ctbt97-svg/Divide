@@ -6,23 +6,22 @@ public class HexPathFinder : MonoBehaviour
      public int _movementRange = 5;
  
 
- private HexTileMapGenerator[,] _map;
+ private Tiles[,] _map;
 
-    private void Start()
+    // Read the map when it is needed: GridManager only builds it in its own Start
+    private bool LoadMap()
     {
-        // if(hexGrid == null)
-        // {
-        //     hexGrid = GetComponentInParent<HexTileMapGenerator>();
-        // }
-        // if(hexGrid != null)
-        // {
-        //     _map = hexGrid.GetMap();
-        // }
+        if(hexGrid == null)
+        {
+            hexGrid = GetComponentInChildren<HexTileMapGenerator>();
+        }
+        _map = hexGrid != null ? hexGrid.GetMap() : null;
+        return _map != null;
     }
 
-   private List<HexGridData> GetTileNeighbors(Vector2Int _tilePos)
+   private List<Tiles> GetTileNeighbors(Vector2Int _tilePos)
     {
-        List<HexGridData> _neighbors = new List<HexGridData>();
+        List<Tiles> _neighbors = new List<Tiles>();
         for(int x = -1 ; x <= 1; x++)
         {
             for(int y = -1 ; y <= 1 ; y++)
@@ -30,8 +29,8 @@ public class HexPathFinder : MonoBehaviour
                 int posX = _tilePos.x + x; 
                 int posY = _tilePos.y + y;
 
-                if(posX >= 0 && posY >= 0 && posX <hexGrid._width && posY < hexGrid._height && 
-                new Vector2Int(posX,posY) != _tilePos)
+                if(posX >= 0 && posY >= 0 && posX < _map.GetLength(0) && posY < _map.GetLength(1) && 
+                new Vector2Int(posX,posY) != _tilePos && _map[posX,posY] != null)
                 {
                     _neighbors.Add(_map[posX,posY]);
                 }
@@ -43,7 +42,7 @@ public class HexPathFinder : MonoBehaviour
 
     
 
-    private bool IsDiagonal(HexTileMapGenerator a, HexTileMapGenerator b)
+    private bool IsDiagonal(Tiles a, Tiles b)
     {
         int dx = Mathf.Abs(a._gridPos.x - b._gridPos.x );
         int dy = Mathf.Abs(a._gridPos.y - b._gridPos.y);
@@ -54,21 +53,23 @@ public class HexPathFinder : MonoBehaviour
     {
         foreach (Tiles tile in _map)
         {
-            if(!Tile._selectedTiles != tile)
+            if(tile != null && Tiles.SelectedTiles != tile)
             {
                 tile._inMoveRange = false;
-                tile.ChangeColor(tile.originalColor);
+                tile.ChangeColor(tile._originalColor);
             }
         }
     }
-public List<Tiles> GetHighLightRange(Vector2 start, int range)
+public List<Tiles> GetHighLightRange(Vector2Int start, int range)
     {
-        ResetGridHighLight();
         List<Tiles> _reachable = new List<Tiles>();
+        if(!LoadMap()) return _reachable;
+
+        ResetGridHighLight();
         Dictionary<Tiles,int> _costSoFar = new Dictionary<Tiles,int>();
         Queue<Tiles> _edge = new Queue<Tiles>();
 
-        Tiles _startTiles = map[start.x,start.y];
+        Tiles _startTiles = _map[start.x,start.y];
         _edge.Enqueue(_startTiles);
         _costSoFar[_startTiles] = 0; 
 
@@ -78,13 +79,13 @@ public List<Tiles> GetHighLightRange(Vector2 start, int range)
             int _currentCost = _costSoFar[_currentTiles];
             foreach (Tiles neighbor in GetTileNeighbors(_currentTiles._gridPos))
             {
-                int _stepCost = IsDiagonal(_currentTiles,_neighbor) ? 5 : 1;
+                int _stepCost = IsDiagonal(_currentTiles,neighbor) ? 5 : 1;
                 int _newCost = _currentCost + _stepCost;
                 
                 if(_newCost <= range && (!_costSoFar.ContainsKey(neighbor) || _newCost <_costSoFar[neighbor]))
                 {
                  _costSoFar[neighbor] = _newCost;
-                 edge.Enqueue(neighbor); 
+                 _edge.Enqueue(neighbor); 
                  if(!_reachable.Contains(neighbor) && neighbor != _startTiles)
                     {
                         _reachable.Add(neighbor);

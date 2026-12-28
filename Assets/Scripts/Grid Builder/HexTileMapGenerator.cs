@@ -10,6 +10,14 @@ public class HexTileMapGenerator : MonoBehaviour
 
      private readonly List<GameObject> _generatedTiles = new List<GameObject>();
 
+    // Tiles by grid position, null until CreateHexMap has run
+    private Tiles[,] _map;
+
+    public Tiles[,] GetMap()
+    {
+        return _map;
+    }
+
 public void CreateHexMap()
     {
         if (hexGrid == null)hexGrid = GetComponentInParent<HexGridData>();
@@ -23,6 +31,7 @@ public void CreateHexMap()
         if (hexGrid._hexPrefab == null)return;
       
         ClearHexMap();
+        _map = new Tiles[hexGrid._width, hexGrid._height];
 
         for (int y = 0; y < hexGrid._height; y++)
         {
@@ -38,6 +47,7 @@ public void CreateHexMap()
                 if (tile != null)
                 {
                     tile.Initialize(new Vector2Int(x, y));
+                    _map[x, y] = tile;
                 }
 
                 _generatedTiles.Add(tileObject);
