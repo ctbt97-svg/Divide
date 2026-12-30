@@ -1,0 +1,7149 @@
+{
+  "pack": "rts-units",
+  "packVersion": "0.1.0",
+  "files": [
+    {
+      "path": "glb/rts-units-footman.glb",
+      "bytes": 302832,
+      "sha256": "3d4e3d8712a7bda61fd98fdbede67dccdd0e972a8cfb973f946ba6d5f5f33c6d"
+    },
+    {
+      "path": "dcc/rts-units-footman.glb",
+      "bytes": 448776,
+      "sha256": "176319e2bdbc6bc0ea93212612b2c9a8777aa4ae4304586dd3a7a0c82c27a4e5"
+    },
+    {
+      "path": "glb/rts-units-peasant.glb",
+      "bytes": 742232,
+      "sha256": "adad84570068766a14a7f1f36a1dbef37cb2f28ffc546075562632f5d9f222c7"
+    },
+    {
+      "path": "dcc/rts-units-peasant.glb",
+      "bytes": 906532,
+      "sha256": "8893e15aa49a98406b559925a2c1c908ebdaa6e84b8e61f509dab269c84c2e16"
+    },
+    {
+      "path": "glb/rts-units-archer.glb",
+      "bytes": 379928,
+      "sha256": "ad5512c180adecf662f7e353eabd735aa6562515e8f91137c11dac105c7b8c54"
+    },
+    {
+      "path": "dcc/rts-units-archer.glb",
+      "bytes": 531220,
+      "sha256": "485981e66e09811f451892de9ab3fc5f29f181677e103c8004a18222323b5321"
+    },
+    {
+      "path": "glb/rts-units-crossbowman.glb",
+      "bytes": 479160,
+      "sha256": "7e5309ca278c7401e900b2b058b7569594debd64566a24ccb166bb941b5a2a11"
+    },
+    {
+      "path": "dcc/rts-units-crossbowman.glb",
+      "bytes": 638644,
+      "sha256": "7440f9b2a7d54eb3afc6ff74c9d24c491ae74c0f6e3136694b8ea79b80390914"
+    },
+    {
+      "path": "glb/rts-units-halberdier.glb",
+      "bytes": 398132,
+      "sha256": "c7c0b305815260de8195154fb29a601cc0428d1d9ce9cc323777c7b737023f86"
+    },
+    {
+      "path": "dcc/rts-units-halberdier.glb",
+      "bytes": 545936,
+      "sha256": "91d3b16cfc32e7573b025a632e8af840ace3c7bd48d0451b2713c44eb7a46ed2"
+    },
+    {
+      "path": "glb/rts-units-priest.glb",
+      "bytes": 438916,
+      "sha256": "6ebeaa4b9eb5ed3cf7d2137e0487bb8945e45cf96f42a0f22168e2a615464ea0"
+    },
+    {
+      "path": "dcc/rts-units-priest.glb",
+      "bytes": 593664,
+      "sha256": "47723e6d31371e2a46b82d5cd2848a66c6bb41387163aae85c90b530a6513952"
+    },
+    {
+      "path": "glb/rts-units-mage.glb",
+      "bytes": 346332,
+      "sha256": "1525a1f2ac993fcd542a9a480b830dc19a0805a93a1eb2fd3618565f73ac1f7c"
+    },
+    {
+      "path": "dcc/rts-units-mage.glb",
+      "bytes": 509384,
+      "sha256": "33dcdd02afb72f25e590f9c20ed1eaf94176a848ccacf1e4b7a2c666c7c7a23b"
+    },
+    {
+      "path": "glb/rts-units-armored-giant.glb",
+      "bytes": 533220,
+      "sha256": "f7968a6781dab65e73316b208e64d81a26fa923d0263d6a5c64d5417787d77e3"
+    },
+    {
+      "path": "dcc/rts-units-armored-giant.glb",
+      "bytes": 731068,
+      "sha256": "fb0bac724e8b5e71be5c8efcea52c712965dc5795fcbc857c98fcbb275ea097a"
+    },
+    {
+      "path": "glb/rts-units-ogre-mercenary.glb",
+      "bytes": 530296,
+      "sha256": "cd9a7bde894350fe3cdeed94027b4b889a742d9e48d3cae95b90fbc06badb9ed"
+    },
+    {
+      "path": "dcc/rts-units-ogre-mercenary.glb",
+      "bytes": 720012,
+      "sha256": "5eace588ef58b71dd9ab97d4e9a1ec6a860f13e8401e000d43b2605ef79a00d2"
+    },
+    {
+      "path": "glb/rts-units-lord-commander.glb",
+      "bytes": 398856,
+      "sha256": "8fab359183d725aefe1ff0546863f1d746f7eecb0bcf0c62b05f257cc25a3120"
+    },
+    {
+      "path": "dcc/rts-units-lord-commander.glb",
+      "bytes": 584212,
+      "sha256": "72809fdceb703b9fae301bca02274d11c9ce47dc1b5389d669b74deda68218cd"
+    },
+    {
+      "path": "glb/rts-units-paladin.glb",
+      "bytes": 418872,
+      "sha256": "1d94d1d5d866aeb5e78e68cdf68b480674e9a7ffd6916202a7d2d9bc90135dec"
+    },
+    {
+      "path": "dcc/rts-units-paladin.glb",
+      "bytes": 583012,
+      "sha256": "a54a957ba6bde68fbf363db7705bdfab3fdf7af2a85e91797a2a1bc9809f1795"
+    },
+    {
+      "path": "glb/rts-units-archmage.glb",
+      "bytes": 532396,
+      "sha256": "1111996e5a584f6946fb70562a31561ddef861e219c65347823c93d5c742b785"
+    },
+    {
+      "path": "dcc/rts-units-archmage.glb",
+      "bytes": 692364,
+      "sha256": "46b96a4b3400e8b1a6cd6ad2888a00c849df8d52110b64e1ee4d5407e04b6ac7"
+    },
+    {
+      "path": "glb/rts-units-ranger.glb",
+      "bytes": 420328,
+      "sha256": "3d35fbe42d4288fd84c61f654ed2df80636c0ebfb907876705fa250daa3dc859"
+    },
+    {
+      "path": "dcc/rts-units-ranger.glb",
+      "bytes": 592360,
+      "sha256": "e31b1247ac13eb304dcecb030bc596f790224c9a2bdeb893715ae4b768430463"
+    },
+    {
+      "path": "glb/rts-units-banner-bearer.glb",
+      "bytes": 480152,
+      "sha256": "d0916de287d2cf66e6cbc3e48b158c12381bdafc7a63d3987f06b1e9ba5d05cd"
+    },
+    {
+      "path": "dcc/rts-units-banner-bearer.glb",
+      "bytes": 658800,
+      "sha256": "3b8fa8a14032c2adab5982d2c3f60f48aa48b44661de69c1fa44e0751a97c7c8"
+    },
+    {
+      "path": "glb/rts-units-knight-mounted.glb",
+      "bytes": 722716,
+      "sha256": "dc7bbb768e2abc436d158e8812f9e5717a0aa515caa9d41399dc5b98e381d82f"
+    },
+    {
+      "path": "dcc/rts-units-knight-mounted.glb",
+      "bytes": 987932,
+      "sha256": "e1fac338748f0cf9c0cbb90bc6bedb9bc8b419fa68ce7eb8a65d65a1905a7ef2"
+    },
+    {
+      "path": "glb/rts-units-horse-archer.glb",
+      "bytes": 581048,
+      "sha256": "5d081e770813b637cc50baef5056367c812d519d3580d9e8fa102f94360a656b"
+    },
+    {
+      "path": "dcc/rts-units-horse-archer.glb",
+      "bytes": 868352,
+      "sha256": "a44006b9c4fecaa0cb737ba25387f3db166104a4d340173eb37ebed06168223c"
+    },
+    {
+      "path": "glb/rts-units-orc-grunt.glb",
+      "bytes": 442060,
+      "sha256": "0ddcf762cc835a6c210bfee3f0004ee3c62b0d0385a9a62d31650cc6d75874f8"
+    },
+    {
+      "path": "dcc/rts-units-orc-grunt.glb",
+      "bytes": 601876,
+      "sha256": "e3952cd53ab47a05da3b4c94d6981bb40f486da536584264105a10db82d3134d"
+    },
+    {
+      "path": "glb/rts-units-goblin-porter.glb",
+      "bytes": 515944,
+      "sha256": "95076d170c810c9838ad328bc87951d25597a5eac7cdcc480d4f0b0e26fc5b27"
+    },
+    {
+      "path": "dcc/rts-units-goblin-porter.glb",
+      "bytes": 679024,
+      "sha256": "358628fde91f38ee0bd5d6db3cd97d4f8d2d2cc90cfb5c10cdc406188202d6dd"
+    },
+    {
+      "path": "glb/rts-units-axe-thrower.glb",
+      "bytes": 415128,
+      "sha256": "143b763912afca5d4573421d83910639e8841ef75a2a5907736a755401238574"
+    },
+    {
+      "path": "dcc/rts-units-axe-thrower.glb",
+      "bytes": 572380,
+      "sha256": "b98806166aa43c45b8c7dae02592382870eadd38507c5c6a55e7d2650c49f28a"
+    },
+    {
+      "path": "glb/rts-units-orc-shaman.glb",
+      "bytes": 552892,
+      "sha256": "6089896ccb5e55b7e89e8a9e694c275a2dd139eefc2f46c26eb81ae484a5df1e"
+    },
+    {
+      "path": "dcc/rts-units-orc-shaman.glb",
+      "bytes": 723100,
+      "sha256": "3e12a5c82c09ed9222206caf204cf898ef5d5315ae25c71116cf0787c7a60d5f"
+    },
+    {
+      "path": "glb/rts-units-war-drummer.glb",
+      "bytes": 495460,
+      "sha256": "4ba11563ee65a2a9c70a5081ce9849541bf36f3bb0e9f0e7827794d76158e514"
+    },
+    {
+      "path": "dcc/rts-units-war-drummer.glb",
+      "bytes": 660444,
+      "sha256": "c1d90fc23b8a2c5c431dccbed7b3f47fd06ec2e6f87e2e45bb853115b54dcdaf"
+    },
+    {
+      "path": "glb/rts-units-orc-brute.glb",
+      "bytes": 637700,
+      "sha256": "5bc910e7361d6f59fe004bda146ad98247360973037e94518d9a7fbfbae03e58"
+    },
+    {
+      "path": "dcc/rts-units-orc-brute.glb",
+      "bytes": 824900,
+      "sha256": "ae30f583ce588a9530cf8e8d07ec6cf901ccdb025cdba0caf8760332495a1ebc"
+    },
+    {
+      "path": "glb/rts-units-boar-rider.glb",
+      "bytes": 714468,
+      "sha256": "9072daee660e95c63fae2ac90c8b0b59563e61a6936b3de839e65f265a68d45c"
+    },
+    {
+      "path": "dcc/rts-units-boar-rider.glb",
+      "bytes": 1010064,
+      "sha256": "e5e6eb0eb2a3e0dceaf8da04b01192d45e073b3dfb612633597fbacacdeb0af4"
+    },
+    {
+      "path": "glb/rts-units-orc-warlord.glb",
+      "bytes": 554476,
+      "sha256": "28f8ff3df394034c28a96314f14e3abd43c199c3a35c2555aef5da835eff3425"
+    },
+    {
+      "path": "dcc/rts-units-orc-warlord.glb",
+      "bytes": 744728,
+      "sha256": "6946c4416c537c577d818c1c67fbff1ffa2d44de73635795b4b981301b0250d6"
+    },
+    {
+      "path": "glb/rts-units-orc-seer.glb",
+      "bytes": 590924,
+      "sha256": "e74f4ce0f5e5e6f5998e4070a97460dc749637a485542d60bc35f30d0cc4d78e"
+    },
+    {
+      "path": "dcc/rts-units-orc-seer.glb",
+      "bytes": 783736,
+      "sha256": "009075b917700e7d914f518ef13558395b489caf0804154872bdadde2db4f8f2"
+    },
+    {
+      "path": "glb/rts-units-orc-blademaster.glb",
+      "bytes": 468704,
+      "sha256": "d2630785d71698797732a38e434dccd366de3b5e548651b355c279d770f30dc6"
+    },
+    {
+      "path": "dcc/rts-units-orc-blademaster.glb",
+      "bytes": 647100,
+      "sha256": "89a430e96a4ffefc24d84b5b8dee56b208783f3e48275ed6e10c1033bf07d223"
+    },
+    {
+      "path": "glb/rts-units-dwarf-miner.glb",
+      "bytes": 465320,
+      "sha256": "33f3245cbe2216619f82a7f5f4debe4b125368bd424bb1f96f5467341ed017c0"
+    },
+    {
+      "path": "dcc/rts-units-dwarf-miner.glb",
+      "bytes": 626892,
+      "sha256": "283471687d9f3ddd8586eaeaa7dc29fa6d3ac238c340baffa4061e7be34abc68"
+    },
+    {
+      "path": "glb/rts-units-dwarf-shieldbearer.glb",
+      "bytes": 401928,
+      "sha256": "6b236b549cf58a3e95811ec5209b831983d4b968228af8e3db8f206b5c54a138"
+    },
+    {
+      "path": "dcc/rts-units-dwarf-shieldbearer.glb",
+      "bytes": 559964,
+      "sha256": "d085e12b19ae9cdebc13eeb01189da38879f9a7ceb5bdae68d77c7da41cf685f"
+    },
+    {
+      "path": "glb/rts-units-dwarf-musketeer.glb",
+      "bytes": 436360,
+      "sha256": "a1a605665e542671e8df8eb3938fa19718cbcdd33622ec1b9ee6becd91c62e0e"
+    },
+    {
+      "path": "dcc/rts-units-dwarf-musketeer.glb",
+      "bytes": 598212,
+      "sha256": "f7d6eb155ea4f7f82e8b4dd04787bd09817e18625ac9628fbb3088e0ead16030"
+    },
+    {
+      "path": "glb/rts-units-rune-priest.glb",
+      "bytes": 480572,
+      "sha256": "8eff4ce3692e6f8ef9fb75a455e0e0fbf847a089ab31afa4f941349ffbc62a6a"
+    },
+    {
+      "path": "dcc/rts-units-rune-priest.glb",
+      "bytes": 623104,
+      "sha256": "f877369c318882c78c476a808daca1eb2140e86cbda87ed5838851283d689a31"
+    },
+    {
+      "path": "glb/rts-units-dwarf-engineer.glb",
+      "bytes": 459856,
+      "sha256": "9faf418eb608606389b78fb236be26fdd3db5206343ec16b60cfa9e0e743e1d2"
+    },
+    {
+      "path": "dcc/rts-units-dwarf-engineer.glb",
+      "bytes": 620568,
+      "sha256": "fc72f977579a9a64250585f4a30fe80fc64e20a3b2982546d44315c4c677b51d"
+    },
+    {
+      "path": "glb/rts-units-steam-golem.glb",
+      "bytes": 478476,
+      "sha256": "d31debaa8464fda9f4a096fb6128ff765077c744ced3228c78af3fb37fffdca2"
+    },
+    {
+      "path": "dcc/rts-units-steam-golem.glb",
+      "bytes": 651880,
+      "sha256": "bd585711b573cbbf5bdc5b07300ad892f79b5816d225bb29707efcc3dd1ccd2b"
+    },
+    {
+      "path": "glb/rts-units-ram-rider.glb",
+      "bytes": 702736,
+      "sha256": "9e64ae71315c33b56650664bc18ed8f2f4f9a1bfc077e95520dbefe41a87b1cd"
+    },
+    {
+      "path": "dcc/rts-units-ram-rider.glb",
+      "bytes": 973108,
+      "sha256": "1ed71f2c656ab0cc71c20c2b90d973e49737f5a680b451f47eafa2f4b7831cf0"
+    },
+    {
+      "path": "glb/rts-units-dwarf-thane.glb",
+      "bytes": 485376,
+      "sha256": "09b827b13a7a1319861bafb8c4dd7fec1756355aadc81cb104f73ad00a744ad1"
+    },
+    {
+      "path": "dcc/rts-units-dwarf-thane.glb",
+      "bytes": 672556,
+      "sha256": "84d92c6081ba4c3090e4c7a5df92403a4cc2ec92e923a673e3d4a2c972eedd17"
+    },
+    {
+      "path": "glb/rts-units-thunder-warden.glb",
+      "bytes": 525820,
+      "sha256": "99233aaa8ef55c8e5928d11d77c4fe24081cd377f439ab96ecea78c2ce94e979"
+    },
+    {
+      "path": "dcc/rts-units-thunder-warden.glb",
+      "bytes": 699460,
+      "sha256": "67023a3ad234850c2e63a288d6b38d5aa6f0d7386ff4dd1c3f5362c82ce1f13a"
+    },
+    {
+      "path": "glb/rts-units-demolition-master.glb",
+      "bytes": 421252,
+      "sha256": "b117814f6530f1f27f3fd18d9c8a7a844650c4734f2a1e6829240e4a9852c6b5"
+    },
+    {
+      "path": "dcc/rts-units-demolition-master.glb",
+      "bytes": 600468,
+      "sha256": "93cdee3de8d526eb3633e0265bf32413e5c4c70f47b9e7878a15b18f30a2c243"
+    },
+    {
+      "path": "glb/rts-units-gravedigger.glb",
+      "bytes": 497476,
+      "sha256": "eaabf6ab5008cb3382947966c5cf1fb18e6e5b50dfd0908ccdd17d6f81fab0eb"
+    },
+    {
+      "path": "dcc/rts-units-gravedigger.glb",
+      "bytes": 661284,
+      "sha256": "d9026c9182e6e138a21711e3ef41cda2d9ac0f604fb2ac7dadb3f01a5e2166c2"
+    },
+    {
+      "path": "glb/rts-units-skeleton-warrior.glb",
+      "bytes": 375700,
+      "sha256": "4407d4c5ea67a45c190472bace789f81cc9d05d0745206af498383e6f781a343"
+    },
+    {
+      "path": "dcc/rts-units-skeleton-warrior.glb",
+      "bytes": 535040,
+      "sha256": "d02115fe42f537b529ad0fa38320209b76b198a87ff17a326fef9b57b36a2d23"
+    },
+    {
+      "path": "glb/rts-units-bone-archer.glb",
+      "bytes": 372996,
+      "sha256": "38e0bff06255d396186175ef6bb80d247f24f25254563adbf877c1009d802916"
+    },
+    {
+      "path": "dcc/rts-units-bone-archer.glb",
+      "bytes": 535256,
+      "sha256": "f7a9853c299a2d33b8a083b825fcfdbc0c3b607ebf4b43379687db8adfc34461"
+    },
+    {
+      "path": "glb/rts-units-necromancer.glb",
+      "bytes": 428156,
+      "sha256": "96bd6a9613607607f475393217e9746321cc36723317ef0823b02849889117a1"
+    },
+    {
+      "path": "dcc/rts-units-necromancer.glb",
+      "bytes": 573948,
+      "sha256": "5cbcd1c7a1ed3aab67383f3280961354bea218c6e3bba68d91909a0d9a87418f"
+    },
+    {
+      "path": "glb/rts-units-mourner.glb",
+      "bytes": 601432,
+      "sha256": "0ba7b1bed1daa424978117f5448ab65464357fc53fe0b21b886739f426290274"
+    },
+    {
+      "path": "dcc/rts-units-mourner.glb",
+      "bytes": 752920,
+      "sha256": "e0d89e1583a22cbf1be592a71b6b0b49f13a01c08baecbd17f1fa2b8879f73f6"
+    },
+    {
+      "path": "glb/rts-units-bone-golem.glb",
+      "bytes": 488980,
+      "sha256": "d42a0fc207a8fe0af4ce9748c02bb725cd72dec38713b78b9d9ee7cb232ed118"
+    },
+    {
+      "path": "dcc/rts-units-bone-golem.glb",
+      "bytes": 675424,
+      "sha256": "0ca4c8ebbc2557fb51107bbc70ff5935b814d2b4bbb263fe30d225ef435dd530"
+    },
+    {
+      "path": "glb/rts-units-bone-rider.glb",
+      "bytes": 667552,
+      "sha256": "6ca710da9397532b69e4a4c04f71fe83f28088b3cd9f3ba608724365706c214c"
+    },
+    {
+      "path": "dcc/rts-units-bone-rider.glb",
+      "bytes": 963176,
+      "sha256": "604162b97175059878857173d5d28a61b30fca3e73b4dff50aed970dd5049e31"
+    },
+    {
+      "path": "glb/rts-units-lich-king.glb",
+      "bytes": 426796,
+      "sha256": "6de8a01fe581bac37752fc89e8aa63841a12c1055aebfad14eec3db474521cc4"
+    },
+    {
+      "path": "dcc/rts-units-lich-king.glb",
+      "bytes": 617724,
+      "sha256": "56c3b52d612ebaf4ef2b2950ce5956e92bb1045a338686f242b4eae947566cd6"
+    },
+    {
+      "path": "glb/rts-units-death-knight.glb",
+      "bytes": 456656,
+      "sha256": "2b67edad9611613d46e7bb99209b472c0ade663586f6b1cd0bdd3e208d23f4d1"
+    },
+    {
+      "path": "dcc/rts-units-death-knight.glb",
+      "bytes": 631236,
+      "sha256": "becd1465b68260da6a5a988457ee46428356a7f93ef9ba74018463d45af37fa5"
+    },
+    {
+      "path": "glb/rts-units-plague-doctor.glb",
+      "bytes": 372992,
+      "sha256": "76a2537dc7ceb6b8594f7ec54d2ef581c413d015e009fbba07b052556027531f"
+    },
+    {
+      "path": "dcc/rts-units-plague-doctor.glb",
+      "bytes": 542828,
+      "sha256": "fe0c739ea9336de783493caaa8b34d0aba5b8f1e17a28a70a9c91606375a0767"
+    },
+    {
+      "path": "glb/rts-units-imp-stoker.glb",
+      "bytes": 275660,
+      "sha256": "b0e106734cd379feadfe39896644d5399ebb1b00e95dba2910ee7ee69dda81f4"
+    },
+    {
+      "path": "dcc/rts-units-imp-stoker.glb",
+      "bytes": 438184,
+      "sha256": "e32f04b82fb6ad8a0a586a7fe0d874fcc38e488152f71e0c9baa4bd705717fd3"
+    },
+    {
+      "path": "glb/rts-units-demon-legionary.glb",
+      "bytes": 471984,
+      "sha256": "f4a7399719c63a4855b14c211d0cd9cfc3f89ad2ba501d28ef681add111b64ca"
+    },
+    {
+      "path": "dcc/rts-units-demon-legionary.glb",
+      "bytes": 640748,
+      "sha256": "446952d431b5cabb8a9b8de81a453ba0beebc8df209b69f18a9ec5315c90c2b3"
+    },
+    {
+      "path": "glb/rts-units-spine-hurler.glb",
+      "bytes": 448504,
+      "sha256": "1c05ce86e55d327a0411b803df7c0638574538b2ac0826b0f5c5d266ca4a1729"
+    },
+    {
+      "path": "dcc/rts-units-spine-hurler.glb",
+      "bytes": 613464,
+      "sha256": "53215e740f83a1269016f7cb324968eb090a17179ba829a498005d7e0e869ac7"
+    },
+    {
+      "path": "glb/rts-units-cultist-summoner.glb",
+      "bytes": 421664,
+      "sha256": "bac8e4d3799daf9faa4d4212324ae1f49d924792a8e0ce972bf0d3ab267d23ab"
+    },
+    {
+      "path": "dcc/rts-units-cultist-summoner.glb",
+      "bytes": 580372,
+      "sha256": "a0c115fd96ded805bb0a78ec7e0a0fa8ba97b5771bf84ee4170082ec546c26bf"
+    },
+    {
+      "path": "glb/rts-units-censer-bearer.glb",
+      "bytes": 719472,
+      "sha256": "913515b0060b9c23491b827a19795834fc70c929e161bbac1fa44a4e8a88f1e5"
+    },
+    {
+      "path": "dcc/rts-units-censer-bearer.glb",
+      "bytes": 886520,
+      "sha256": "b3506e2c9265a9a3894da5329a17df10580a7dd0a3c7f1611bb4b9278a91d9b8"
+    },
+    {
+      "path": "glb/rts-units-magma-colossus.glb",
+      "bytes": 673088,
+      "sha256": "a24a31f59bcfc6930532821c321a0bcd692d0182d7be41bc17cc27ce223fa8e2"
+    },
+    {
+      "path": "dcc/rts-units-magma-colossus.glb",
+      "bytes": 861216,
+      "sha256": "183a8d2d12c35cf55d6a6ad1b7bdf9a6c5f77223b217fe49dc38ffe68c45a049"
+    },
+    {
+      "path": "glb/rts-units-nightmare-rider.glb",
+      "bytes": 701468,
+      "sha256": "663b8d1751c4368b5f34e29173c6e46935c970fc975025ee99b27d0020cb897b"
+    },
+    {
+      "path": "dcc/rts-units-nightmare-rider.glb",
+      "bytes": 1004044,
+      "sha256": "4bb70fbe5054b4109e356595df6581e94b5edea6dc84ac033bf8a27e7e194204"
+    },
+    {
+      "path": "glb/rts-units-ash-duke.glb",
+      "bytes": 564628,
+      "sha256": "b2520c9b5818231d5d368053d6157920967061ac1b24352f85248a766b4b8c8d"
+    },
+    {
+      "path": "dcc/rts-units-ash-duke.glb",
+      "bytes": 761940,
+      "sha256": "a1cf12c2dd004d04d882ddbdf5158c88a05fe32391fa64a22229133aff867971"
+    },
+    {
+      "path": "glb/rts-units-whisper-matron.glb",
+      "bytes": 465892,
+      "sha256": "69f0a29eb94dedd465a994d949f4a144ece8c7dc1344e44f86afca198d774ed4"
+    },
+    {
+      "path": "dcc/rts-units-whisper-matron.glb",
+      "bytes": 628108,
+      "sha256": "ca97305d14f52d23982673d7560a789c15ea2a41d8a85c43fe2ad0789d415707"
+    },
+    {
+      "path": "glb/rts-units-abyss-executioner.glb",
+      "bytes": 486240,
+      "sha256": "af45d7def5a3272cdcca698f391f61bc843e8ece2fef12fd9db18ffe26621336"
+    },
+    {
+      "path": "dcc/rts-units-abyss-executioner.glb",
+      "bytes": 675408,
+      "sha256": "49e9b63d498ab0d0160edbfcf805c03527f9afb521372a84e5b5d93c1b0c8e66"
+    },
+    {
+      "path": "glb/rts-units-elf-forester.glb",
+      "bytes": 480452,
+      "sha256": "11ce0afc26305cf001df6a4094e121e34810373bdc6d8ce14b333fbcbbd0477f"
+    },
+    {
+      "path": "dcc/rts-units-elf-forester.glb",
+      "bytes": 641316,
+      "sha256": "877feca4e0aa194cd653419f0128c2ddeece123ea82a4c1552444dab7bbb7714"
+    },
+    {
+      "path": "glb/rts-units-grove-warden.glb",
+      "bytes": 439276,
+      "sha256": "14e37de89ec95a86c4ac2ce15001687234794c4c66266bd7960259b4f1f3217c"
+    },
+    {
+      "path": "dcc/rts-units-grove-warden.glb",
+      "bytes": 604712,
+      "sha256": "6a8854421755934a3237f55d3d35ec3b6533cfdc41b05a19c220d458c74105e6"
+    },
+    {
+      "path": "glb/rts-units-antler-archer.glb",
+      "bytes": 413044,
+      "sha256": "61869b260ff410b147733d2af480b7ce6157be7f1a0a1b1ef6c679cc3a9c8069"
+    },
+    {
+      "path": "dcc/rts-units-antler-archer.glb",
+      "bytes": 582396,
+      "sha256": "ec004dbbea71c95a04e89b02fe17b792f04d6670042046717b0240a4ad9a94f6"
+    },
+    {
+      "path": "glb/rts-units-elf-druid.glb",
+      "bytes": 476812,
+      "sha256": "15844467d3f656585e307905af1a647c4626db29032798018c215ac4e16085b4"
+    },
+    {
+      "path": "dcc/rts-units-elf-druid.glb",
+      "bytes": 642432,
+      "sha256": "99f594b19560f8efa877e0b243f9e6533345fab431197e7e49ecdf079110a001"
+    },
+    {
+      "path": "glb/rts-units-wind-harpist.glb",
+      "bytes": 491324,
+      "sha256": "bd70363381eb8d362cbc01d64b8ae5125d7d5592b049ede03c782fff5ee92004"
+    },
+    {
+      "path": "dcc/rts-units-wind-harpist.glb",
+      "bytes": 655568,
+      "sha256": "2fdaf1914c8fc780fad1664d3898accf75a0d3f324a4f4062f1960841b81f98b"
+    },
+    {
+      "path": "glb/rts-units-treant.glb",
+      "bytes": 472504,
+      "sha256": "cfe6c1e2018d36cb8689452b209eb6c35714ed392f3b182ffc549b0f8aac3964"
+    },
+    {
+      "path": "dcc/rts-units-treant.glb",
+      "bytes": 679932,
+      "sha256": "a76025798dd8654a5e1c34d20f0bfc2a5bc1e274d2aa767ef0831450c3b0638f"
+    },
+    {
+      "path": "glb/rts-units-stag-rider.glb",
+      "bytes": 678828,
+      "sha256": "5bf7c414d28ad483123117f6500dd94ad3bef0d8bafd167492035f27672ab4c3"
+    },
+    {
+      "path": "dcc/rts-units-stag-rider.glb",
+      "bytes": 987128,
+      "sha256": "d74de23af86edf7b397cddc0e87d11a7bbb76b2ddf5220c1f4ffb8b9aafa522e"
+    },
+    {
+      "path": "glb/rts-units-grove-lord.glb",
+      "bytes": 468020,
+      "sha256": "467476e067e90360243c0529f794f43568b26bca0d41fb9f0395c851c6a48d26"
+    },
+    {
+      "path": "dcc/rts-units-grove-lord.glb",
+      "bytes": 666612,
+      "sha256": "ea2b4728619d0613d709d85f8acd80f01631a13fdf2ce6e3b56d8711cbef357b"
+    },
+    {
+      "path": "glb/rts-units-leaf-seer.glb",
+      "bytes": 503008,
+      "sha256": "e2447044f699844dad52d317feb82c46e5d491f64f058a069f4d0c7afd5782c5"
+    },
+    {
+      "path": "dcc/rts-units-leaf-seer.glb",
+      "bytes": 704432,
+      "sha256": "acdd47554488f0fc679dc2e2de208ba333e4f6ec5d9f8f12b2495e0691b9b980"
+    },
+    {
+      "path": "glb/rts-units-blade-dancer.glb",
+      "bytes": 486364,
+      "sha256": "f974f0dcd5f78d30c3d496bbd3856f7b61fd6aefe89803f2ba1ec5f9a2e33d9b"
+    },
+    {
+      "path": "dcc/rts-units-blade-dancer.glb",
+      "bytes": 685028,
+      "sha256": "03ea400281a0b50eaec1c61649d293acb28c94e536ce25642c8bfdd0e85b02fb"
+    },
+    {
+      "path": "glb/rts-units-scale-warrior.glb",
+      "bytes": 513964,
+      "sha256": "e141a0ae288ba995d35d79296a2458abe71c503156e338af75ea473c1257e625"
+    },
+    {
+      "path": "dcc/rts-units-scale-warrior.glb",
+      "bytes": 694292,
+      "sha256": "c02bf18183d42165b1ac2ec3116f7b90751a3272e9f5fa8a1da2bf9d04d1772f"
+    },
+    {
+      "path": "glb/rts-units-reed-gatherer.glb",
+      "bytes": 595304,
+      "sha256": "6e33d77718d998007cecbaec0e88dd9f0d8723944b54b9f28311cf5e82d286ef"
+    },
+    {
+      "path": "dcc/rts-units-reed-gatherer.glb",
+      "bytes": 771600,
+      "sha256": "012e573cd57100c275b71f879ed890767e88b8b8b6fdf0fc1fe06fdef1a33d11"
+    },
+    {
+      "path": "glb/rts-units-dart-thrower.glb",
+      "bytes": 500064,
+      "sha256": "036c07edb971269a4ad3e0c5b72caec930dfcb5f1f7cb8ad17e9bb8346c74a1a"
+    },
+    {
+      "path": "dcc/rts-units-dart-thrower.glb",
+      "bytes": 680008,
+      "sha256": "713715a29797ad3fc5772dfe8ade9e0dc9faa383f50d7815c90154491e1b295e"
+    },
+    {
+      "path": "glb/rts-units-chameleon-shaman.glb",
+      "bytes": 632260,
+      "sha256": "6b75f3e81c48eebb249db4d0a6d29fae9078f482883e04576447b2886c04ed4f"
+    },
+    {
+      "path": "dcc/rts-units-chameleon-shaman.glb",
+      "bytes": 813992,
+      "sha256": "d840479d9a0f24aa754682dbea1ee1f6a27497da490453c5c88c86ef78a17c2f"
+    },
+    {
+      "path": "glb/rts-units-totem-keeper.glb",
+      "bytes": 548140,
+      "sha256": "6a2af5499b651282b230666defc896400cfae649e9efc699eab9bccd1eafbb5e"
+    },
+    {
+      "path": "dcc/rts-units-totem-keeper.glb",
+      "bytes": 729480,
+      "sha256": "9018f03a78b0270ac1dbd94551c02b13c064dc11e2f2c4cdde13a87a86a1e1df"
+    },
+    {
+      "path": "glb/rts-units-swamp-bulwark.glb",
+      "bytes": 588712,
+      "sha256": "95bb7c429c4c4aa5a34bf2ce85763b864e6c5a5fb17b69ff667266ce6bd19ca5"
+    },
+    {
+      "path": "dcc/rts-units-swamp-bulwark.glb",
+      "bytes": 793920,
+      "sha256": "456072f23f6379af749fa1e04ebb628b12d51dcb2e16b9b7b4cf1baa09b28485"
+    },
+    {
+      "path": "glb/rts-units-runner-rider.glb",
+      "bytes": 666492,
+      "sha256": "50694b915bc172817da36947886ca4375a62d4ac82692e6e57bf21c427912da1"
+    },
+    {
+      "path": "dcc/rts-units-runner-rider.glb",
+      "bytes": 963440,
+      "sha256": "6fc135f23f1ec02add3a6e19385a4dc891283ab4b9284e4fc6299e4a8e986bd7"
+    },
+    {
+      "path": "glb/rts-units-feathered-chief.glb",
+      "bytes": 597960,
+      "sha256": "e945cabf21cd048a96ec03e285cbd3524cbf3f423a6a34b27d5e9e043e3f2848"
+    },
+    {
+      "path": "dcc/rts-units-feathered-chief.glb",
+      "bytes": 810176,
+      "sha256": "d2bb648a11da0aa6d4a5b407e75a6788bec7ef1d5b4b52a9fd7f63de7dae231d"
+    },
+    {
+      "path": "glb/rts-units-sun-priestess.glb",
+      "bytes": 537992,
+      "sha256": "734b1e9e2eb7d7191d60786eb11d959880a972bcf67aaf5b3cb6068b3602b50d"
+    },
+    {
+      "path": "dcc/rts-units-sun-priestess.glb",
+      "bytes": 730856,
+      "sha256": "0239ec7b8d21aa1991ff121bcebce414f7851f126a608e992ff2893e7c22a95f"
+    },
+    {
+      "path": "glb/rts-units-blowgun-hunter.glb",
+      "bytes": 504612,
+      "sha256": "6207c8b88f82432eae2f32296a652252c2d56e0c74b873e4d4f88ea0b7a684e7"
+    },
+    {
+      "path": "dcc/rts-units-blowgun-hunter.glb",
+      "bytes": 705376,
+      "sha256": "8786e4f649574ccedbea9788af6670f4092a620d06e3b867764f370e65223e38"
+    },
+    {
+      "path": "glb/rts-units-angel-apprentice.glb",
+      "bytes": 525432,
+      "sha256": "a2951c36b57f27e37b0d7cf15f65339f66a9c9be12578dffca6bdb8a39acc1be"
+    },
+    {
+      "path": "dcc/rts-units-angel-apprentice.glb",
+      "bytes": 688192,
+      "sha256": "69cc7021cce147fb5e6363d5ef8a3b0c3e7726226cddf8d1f59a925177a669fd"
+    },
+    {
+      "path": "glb/rts-units-gate-warden.glb",
+      "bytes": 447120,
+      "sha256": "65850b39090bb6e987c83efd76fac360226ff7f096fa3ad3432ed36d243d45ee"
+    },
+    {
+      "path": "dcc/rts-units-gate-warden.glb",
+      "bytes": 614316,
+      "sha256": "4a290019997ee1968f3fe9359ed0204f90e3de5d073160e10dcb352dede893db"
+    },
+    {
+      "path": "glb/rts-units-ring-thrower.glb",
+      "bytes": 436600,
+      "sha256": "be42c4d76c91ece06a20652f43bf9947f96d268f1b77dc555003657b25e97381"
+    },
+    {
+      "path": "dcc/rts-units-ring-thrower.glb",
+      "bytes": 605160,
+      "sha256": "759d9e51c3d705bf4e7d208c837a65e90c9621ebf95bd291663d1c45e729b7f9"
+    },
+    {
+      "path": "glb/rts-units-lightbearer.glb",
+      "bytes": 486208,
+      "sha256": "3914d4dcad37b8e1076770965851f482176cd29d213ad56b1b76179b785160bd"
+    },
+    {
+      "path": "dcc/rts-units-lightbearer.glb",
+      "bytes": 654112,
+      "sha256": "a672dcaa88aeecfd51b47cc7dd70e2910ea032a0a4d4392506e388be274c93b2"
+    },
+    {
+      "path": "glb/rts-units-herald-trumpeter.glb",
+      "bytes": 485136,
+      "sha256": "bd2a54791cb69eeda19bb71679bb57bff88d1214aec81d0d13532c8ff8a449cd"
+    },
+    {
+      "path": "dcc/rts-units-herald-trumpeter.glb",
+      "bytes": 650304,
+      "sha256": "ddb26639937cc1b1f7962af2b18aeb51842ea900b4c33d483b1ef7e364cbc19a"
+    },
+    {
+      "path": "glb/rts-units-marble-colossus.glb",
+      "bytes": 542240,
+      "sha256": "b423d0accd875bb9511c44b400d5ad850c50a9cc353719788ae4a5935634eb3d"
+    },
+    {
+      "path": "dcc/rts-units-marble-colossus.glb",
+      "bytes": 722076,
+      "sha256": "c0696d7eec6acc57c0bc9c299d9f255a28070522e1ae00104c853bc6aed15cc9"
+    },
+    {
+      "path": "glb/rts-units-pegasus-knight.glb",
+      "bytes": 782048,
+      "sha256": "1a0335998ea2952299457dd97d0cefd0e5f9ca5241a3df70e9246b51863f2858"
+    },
+    {
+      "path": "dcc/rts-units-pegasus-knight.glb",
+      "bytes": 1082552,
+      "sha256": "c51d00e685c7d8f8eccaa49d1061d5cdb8e07bc68b601343b673251a05c4a1d5"
+    },
+    {
+      "path": "glb/rts-units-archangel.glb",
+      "bytes": 562608,
+      "sha256": "3acc586e2e8a3d374b21f10b78eb51d0fd99f28cd5fbec24f16eaef28513c5f7"
+    },
+    {
+      "path": "dcc/rts-units-archangel.glb",
+      "bytes": 763412,
+      "sha256": "6ad56f4041d823234c25e9d88e8c5be67fe068a0c726053353544675ed50f9bf"
+    },
+    {
+      "path": "glb/rts-units-scale-oracle.glb",
+      "bytes": 581360,
+      "sha256": "e28b39a813dc5080112c079edb48a1bfa103e7c33e68922c543a57ed4bd927ea"
+    },
+    {
+      "path": "dcc/rts-units-scale-oracle.glb",
+      "bytes": 780300,
+      "sha256": "28509bf410d8a6a25654107e7e92babaa664c7c10cf333e78cdd277472c0a090"
+    },
+    {
+      "path": "glb/rts-units-avenger.glb",
+      "bytes": 646648,
+      "sha256": "406599fe7bd3ac75dd93a71e35a346671d03453bba9d74de90b3d36d2e268737"
+    },
+    {
+      "path": "dcc/rts-units-avenger.glb",
+      "bytes": 846368,
+      "sha256": "a4e67322ec0c55ebdcd4730693d331fd3d70a5d61cb4528fed9f32abbf408216"
+    },
+    {
+      "path": "glb/catalog.glb",
+      "bytes": 1965628,
+      "sha256": "55cf828543f97a42da0974360fedc7fd64991306c8e8cface0519dda93e42d71"
+    },
+    {
+      "path": "dcc/catalog.glb",
+      "bytes": 18009560,
+      "sha256": "da4683e147c0116c094214573dc00fa9acf3f71c4424612fc775626f530c51d2"
+    },
+    {
+      "path": "components/RtsUnitsFootman.tsx",
+      "bytes": 1769,
+      "sha256": "35f8253d8f67b851e4a9f76401f5d55376f5972514e4c6c6e496e899e774e4b3"
+    },
+    {
+      "path": "components/RtsUnitsPeasant.tsx",
+      "bytes": 1769,
+      "sha256": "d85779a2d4d25655da97d63e3c77d4d2160e1469c9370187593d323ca3d7b3f1"
+    },
+    {
+      "path": "components/RtsUnitsArcher.tsx",
+      "bytes": 1752,
+      "sha256": "473a994f5fee08986aff5c17c5854d69a382bf29f1c01ece0df64f33acf712d5"
+    },
+    {
+      "path": "components/RtsUnitsCrossbowman.tsx",
+      "bytes": 1837,
+      "sha256": "750caefaa3d6af2a1d314f0f1c4e7cd7bd89b4fdb5e621a113c4e81ee9f25ce9"
+    },
+    {
+      "path": "components/RtsUnitsHalberdier.tsx",
+      "bytes": 1820,
+      "sha256": "bee472694ebc352bc9459f0ec72f4fe048b5569bcaefcaff9b807b8ee2b0c85d"
+    },
+    {
+      "path": "components/RtsUnitsPriest.tsx",
+      "bytes": 1752,
+      "sha256": "eb6dfa9c8ac41128128313c13da99fea5847273423305f1487ae0d21bf54e4c1"
+    },
+    {
+      "path": "components/RtsUnitsMage.tsx",
+      "bytes": 1718,
+      "sha256": "0b0d2644abaf85b92b8181824e20f74372d28a95a032215739baf6524984e7e3"
+    },
+    {
+      "path": "components/RtsUnitsArmoredGiant.tsx",
+      "bytes": 1856,
+      "sha256": "35ad284e3fe66158b101abf0cb25cb5d3bb34fde81cea0e1418fdb82d0770ded"
+    },
+    {
+      "path": "components/RtsUnitsOgreMercenary.tsx",
+      "bytes": 1877,
+      "sha256": "2401b2655c40c75b9edb0123a1bb5ef3b4c6bae7a0928b5439d6f1fd6049e9c3"
+    },
+    {
+      "path": "components/RtsUnitsLordCommander.tsx",
+      "bytes": 1877,
+      "sha256": "e51115eef969136526164480847be1d5a0168f8ae2c36f4625fc2781ec68378d"
+    },
+    {
+      "path": "components/RtsUnitsPaladin.tsx",
+      "bytes": 1769,
+      "sha256": "28c2be32c485ffdac9b5720394b5a62beba7ebbda9cfc4b579dff4d5dbb5c2f5"
+    },
+    {
+      "path": "components/RtsUnitsArchmage.tsx",
+      "bytes": 1786,
+      "sha256": "12ed4af1860361bd5a859350a2cd7c77ecd6c5fc6ff86d72b0c5af611b966629"
+    },
+    {
+      "path": "components/RtsUnitsRanger.tsx",
+      "bytes": 1752,
+      "sha256": "4a164a3d913c9e5d0a5e2d46380d2caf8ebceb7bb689cdfc2620afe636091146"
+    },
+    {
+      "path": "components/RtsUnitsBannerBearer.tsx",
+      "bytes": 1860,
+      "sha256": "278e9335a3aab3000099f2e0a54c43067dcc21514d02d7851cd4e0aefadce544"
+    },
+    {
+      "path": "components/RtsUnitsKnightMounted.tsx",
+      "bytes": 1877,
+      "sha256": "eeaae30b14b1f03314738b99a9314f93abc4f17a0cc315864007d2293ec4d834"
+    },
+    {
+      "path": "components/RtsUnitsHorseArcher.tsx",
+      "bytes": 1843,
+      "sha256": "1e135a9e66ccd171a04f70ad61763ac78b76816a3f6c6731c6b4d0b9c18311df"
+    },
+    {
+      "path": "components/RtsUnitsOrcGrunt.tsx",
+      "bytes": 1780,
+      "sha256": "bc52c089a4fb56d3dd8efe66dde19b5e0432ed4cb421edc0f211e14866d3c6c7"
+    },
+    {
+      "path": "components/RtsUnitsGoblinPorter.tsx",
+      "bytes": 1856,
+      "sha256": "5688c274b5f46141d8714ed73018c210b5397218a0e3fe6ee48223c5f32986a1"
+    },
+    {
+      "path": "components/RtsUnitsAxeThrower.tsx",
+      "bytes": 1822,
+      "sha256": "0b8ffedb6e60e5f21c676fb31ed6a622e181a3420f26cac56baae3d5492a3f88"
+    },
+    {
+      "path": "components/RtsUnitsOrcShaman.tsx",
+      "bytes": 1797,
+      "sha256": "6a2e761249370c02a9dcbb392ad128368ff21f340498ce1ea3a840b90a55896b"
+    },
+    {
+      "path": "components/RtsUnitsWarDrummer.tsx",
+      "bytes": 1822,
+      "sha256": "16e927d890b577ef462309d8d20c3ea371ac2004493100cf298fab8edfb1b10e"
+    },
+    {
+      "path": "components/RtsUnitsOrcBrute.tsx",
+      "bytes": 1780,
+      "sha256": "c880ff28e135961ac4b717bd19e9922d95f39e835b0d31809f9a2266d8db5744"
+    },
+    {
+      "path": "components/RtsUnitsBoarRider.tsx",
+      "bytes": 1805,
+      "sha256": "d966b3ef937154935fee3b430becd9da2f30d65fc6f7634e76a5caae06e35d61"
+    },
+    {
+      "path": "components/RtsUnitsOrcWarlord.tsx",
+      "bytes": 1814,
+      "sha256": "d3dd98c6f07e6cfc700da026dd0c01d50477bb0cd389f0e864dfac0adacd4633"
+    },
+    {
+      "path": "components/RtsUnitsOrcSeer.tsx",
+      "bytes": 1763,
+      "sha256": "49552a9731437eff216114b1258950d608c0a4caf946cbdfeaddbfef31c138cb"
+    },
+    {
+      "path": "components/RtsUnitsOrcBlademaster.tsx",
+      "bytes": 1882,
+      "sha256": "9a02aeea00f823953dac63a46efb2251a180a2cac3b0a1a6a5d77d932c64cefe"
+    },
+    {
+      "path": "components/RtsUnitsDwarfMiner.tsx",
+      "bytes": 1814,
+      "sha256": "a8fc032cf0a6eee67a2e5fe18beea95ae6cd4bb5447789c71c596c7551e00ede"
+    },
+    {
+      "path": "components/RtsUnitsDwarfShieldbearer.tsx",
+      "bytes": 1933,
+      "sha256": "ed0761b8a4f7fcf6baeaac3f12ff841eaba79da874917164bff6845f02a6d8e9"
+    },
+    {
+      "path": "components/RtsUnitsDwarfMusketeer.tsx",
+      "bytes": 1882,
+      "sha256": "6fb4b6a9dc75838cfdba391ac71ce219927dbbe7d0bf34e266cc70779ea3a1fe"
+    },
+    {
+      "path": "components/RtsUnitsRunePriest.tsx",
+      "bytes": 1826,
+      "sha256": "3fe7cda22641b0a9f277fb6856b6fa8d0d57152b343430a91003e7987c7e0a5e"
+    },
+    {
+      "path": "components/RtsUnitsDwarfEngineer.tsx",
+      "bytes": 1865,
+      "sha256": "9aa2503d43ad38b33dc8e93c878195d11bf286528693b688f42f4af86490ef87"
+    },
+    {
+      "path": "components/RtsUnitsSteamGolem.tsx",
+      "bytes": 1826,
+      "sha256": "2d62fd1e9ce9c5581acc7b7be54071a5c19ee1ec481374adfb00763fd1abbdb9"
+    },
+    {
+      "path": "components/RtsUnitsRamRider.tsx",
+      "bytes": 1792,
+      "sha256": "2e38407b7a61aa886d60d3d186ab0bd50ff4c94186d399fc34ac1863ad383eb7"
+    },
+    {
+      "path": "components/RtsUnitsDwarfThane.tsx",
+      "bytes": 1814,
+      "sha256": "060a9800ae197d664b3ba1c00cdddf4f300c05625ae49565207d449b4f89e6b2"
+    },
+    {
+      "path": "components/RtsUnitsThunderWarden.tsx",
+      "bytes": 1877,
+      "sha256": "7fb5da7f949ecf3da9f39d73ca716060de0e1f18fe81b06efb0ca8c28c61ff77"
+    },
+    {
+      "path": "components/RtsUnitsDemolitionMaster.tsx",
+      "bytes": 1928,
+      "sha256": "3b645197760a92028e51d8e0bb0d76accf26788a2ba7bc1d3e8465d9d65857f2"
+    },
+    {
+      "path": "components/RtsUnitsGravedigger.tsx",
+      "bytes": 1839,
+      "sha256": "dc9c90eda294b9ca0bc7a8bcfa4a541986fca4dd7270b83c7a5f755f17af9b57"
+    },
+    {
+      "path": "components/RtsUnitsSkeletonWarrior.tsx",
+      "bytes": 1913,
+      "sha256": "9be19b31d8b81925107c629c5c8ed6b7fef578d3db61e02ac211bec0deebaf88"
+    },
+    {
+      "path": "components/RtsUnitsBoneArcher.tsx",
+      "bytes": 1828,
+      "sha256": "f9a3db6d7e142fc2097efaefb1b7551111cabdf4c88a3d72a5c50a6efcc9e1a7"
+    },
+    {
+      "path": "components/RtsUnitsNecromancer.tsx",
+      "bytes": 1839,
+      "sha256": "2d5775a019eb65dde9f63bcb29c53a9f84c5b5a3a4dc08168f20d3943f0e2ca0"
+    },
+    {
+      "path": "components/RtsUnitsMourner.tsx",
+      "bytes": 1771,
+      "sha256": "6d70a8d234fab445d8a72e359b36c91fb121b35498614bf9424a7287a9ece53f"
+    },
+    {
+      "path": "components/RtsUnitsBoneGolem.tsx",
+      "bytes": 1811,
+      "sha256": "4c0e7f85546974fd95831afe2be33ec66b27b1eff4ab687b899dd0a17dd51212"
+    },
+    {
+      "path": "components/RtsUnitsBoneRider.tsx",
+      "bytes": 1811,
+      "sha256": "eee42a25da6790b3c02ce6c78c8ff3cc51914dcb210f002d2577a77b4c732a8e"
+    },
+    {
+      "path": "components/RtsUnitsLichKing.tsx",
+      "bytes": 1794,
+      "sha256": "c06331296670ba74e1b6cc3ac0d0622c9e210b6410bd8a1bff91120c557bbf50"
+    },
+    {
+      "path": "components/RtsUnitsDeathKnight.tsx",
+      "bytes": 1845,
+      "sha256": "1ed7ee516d38a94bf569058822248a434fc763980f0bac2657143101f5c24315"
+    },
+    {
+      "path": "components/RtsUnitsPlagueDoctor.tsx",
+      "bytes": 1862,
+      "sha256": "b4e455c2c9432de6d501788318944cdadc0f27163e468f94be363d5ccfbb034e"
+    },
+    {
+      "path": "components/RtsUnitsImpStoker.tsx",
+      "bytes": 1811,
+      "sha256": "bf4b057426cec25a19c80dba72bced81d9c57bf1940393b2ce5257d6eb595f8e"
+    },
+    {
+      "path": "components/RtsUnitsDemonLegionary.tsx",
+      "bytes": 1898,
+      "sha256": "b436c9ce1b7be5b2aea226408bb00ef55eb69635fdd88ac6a773c2f574b17f19"
+    },
+    {
+      "path": "components/RtsUnitsSpineHurler.tsx",
+      "bytes": 1845,
+      "sha256": "51947e6e798b514e509c6590e02d7ccdf05041763d46f936a266686eb7248ce8"
+    },
+    {
+      "path": "components/RtsUnitsCultistSummoner.tsx",
+      "bytes": 1913,
+      "sha256": "48944149b8426684eb42c0b62a3282e455129d0525cc9856c2b9f580a1d9486b"
+    },
+    {
+      "path": "components/RtsUnitsCenserBearer.tsx",
+      "bytes": 1862,
+      "sha256": "8987cf565edf50997f318c965ccb19f7635c521dcd29042c92b8ed29542c054c"
+    },
+    {
+      "path": "components/RtsUnitsMagmaColossus.tsx",
+      "bytes": 1879,
+      "sha256": "c4126e94c67ed578c7dc07ee3b6fcc6be3d7caed1eb0c3e6b18c64c90771c41d"
+    },
+    {
+      "path": "components/RtsUnitsNightmareRider.tsx",
+      "bytes": 1896,
+      "sha256": "42349e94a8bc2792a5c6e352261d32eb9cfa1c9ca1a20235f46a074e6c4e6af5"
+    },
+    {
+      "path": "components/RtsUnitsAshDuke.tsx",
+      "bytes": 1777,
+      "sha256": "0aae5149c3cd6517ff132121ba73cebe7e5b3889f2446999ead2bdac08d78796"
+    },
+    {
+      "path": "components/RtsUnitsWhisperMatron.tsx",
+      "bytes": 1879,
+      "sha256": "b101e7d40b1343f9e6a885fee597c37c4c42aba992ea0282926b4896f4985bb2"
+    },
+    {
+      "path": "components/RtsUnitsAbyssExecutioner.tsx",
+      "bytes": 1930,
+      "sha256": "4718fbd05db25db32319cde5ff101d0b06043d87c121dbba15a2ff0ed8081dae"
+    },
+    {
+      "path": "components/RtsUnitsElfForester.tsx",
+      "bytes": 1845,
+      "sha256": "163f6f9319f72f465620c4479aa669b7e36235b9b5608e628432252327cd0a6b"
+    },
+    {
+      "path": "components/RtsUnitsGroveWarden.tsx",
+      "bytes": 1853,
+      "sha256": "e2d86882b8144e3f29a960449b9be7334be3ae064c04574eb748ea36dd373414"
+    },
+    {
+      "path": "components/RtsUnitsAntlerArcher.tsx",
+      "bytes": 1870,
+      "sha256": "e47d449390a597b529dba8c7f1a9c2d640d8bef1a12c8db998c6788c95e1a706"
+    },
+    {
+      "path": "components/RtsUnitsElfDruid.tsx",
+      "bytes": 1794,
+      "sha256": "04aa9ac79142639532a0e681ed6a4fc972dc0324cd3dd2751c052e3109159bdf"
+    },
+    {
+      "path": "components/RtsUnitsWindHarpist.tsx",
+      "bytes": 1853,
+      "sha256": "8613faad84a649849e7d9f1dd0101785acb21b67f9c61346fc4b0456253ec9c4"
+    },
+    {
+      "path": "components/RtsUnitsTreant.tsx",
+      "bytes": 1762,
+      "sha256": "e056e06f3c8d7e727e5a3f099c21537c47dcdd0a9f0310428baa596aa0a0a4bf"
+    },
+    {
+      "path": "components/RtsUnitsStagRider.tsx",
+      "bytes": 1819,
+      "sha256": "81c6a48749f53b0df8a31b6c0a9d717a7cfc58cabcfd759d6f0a8eba7dbe594c"
+    },
+    {
+      "path": "components/RtsUnitsGroveLord.tsx",
+      "bytes": 1819,
+      "sha256": "d7d0a064ee08dce8cfc46bee4d7da95a14b909c00831853ada7dd3cd64f9c1bc"
+    },
+    {
+      "path": "components/RtsUnitsLeafSeer.tsx",
+      "bytes": 1802,
+      "sha256": "9bc81170517438d976f16defda048a4844adde47f47b4a80f59e3b296f21878a"
+    },
+    {
+      "path": "components/RtsUnitsBladeDancer.tsx",
+      "bytes": 1853,
+      "sha256": "07ffdd9c93febb58fe60fee2655908fb0221ffe6274e60f0f8a3819d7fe81f43"
+    },
+    {
+      "path": "components/RtsUnitsScaleWarrior.tsx",
+      "bytes": 1870,
+      "sha256": "5c1334924e2fee0639b953bfc4b3e121385317d38deeb9b18860c7b2c2cd0aaa"
+    },
+    {
+      "path": "components/RtsUnitsReedGatherer.tsx",
+      "bytes": 1870,
+      "sha256": "fbc530c9f640fa7c7f03a3226b651759ecb92b7414bac7b1d7552278bc9ab38d"
+    },
+    {
+      "path": "components/RtsUnitsDartThrower.tsx",
+      "bytes": 1853,
+      "sha256": "dcfe0d6b6eca0529e9c7f26b6c9572e3a8f0b01e65355c7e9a6863585825c8da"
+    },
+    {
+      "path": "components/RtsUnitsChameleonShaman.tsx",
+      "bytes": 1921,
+      "sha256": "3c5cb26064c25e1976bb5fa003efb148e7f396b243bd02a7ce099ceee4cb2119"
+    },
+    {
+      "path": "components/RtsUnitsTotemKeeper.tsx",
+      "bytes": 1853,
+      "sha256": "4f1ebb317b1c99b4d7bb7240081379078c05185831c294836ab70be2f1556107"
+    },
+    {
+      "path": "components/RtsUnitsSwampBulwark.tsx",
+      "bytes": 1870,
+      "sha256": "edef950132e999e22182b9c3d11abbe0afdb33588e1c403493ab49cda1e90906"
+    },
+    {
+      "path": "components/RtsUnitsRunnerRider.tsx",
+      "bytes": 1853,
+      "sha256": "321c53e7af647d8553a8a201708a8e5408466b38e62970b593fa4db5426d3bdf"
+    },
+    {
+      "path": "components/RtsUnitsFeatheredChief.tsx",
+      "bytes": 1904,
+      "sha256": "d9c03c58dc408360f9aae94284b5ebb26051bd38633412547461b3d7768ce3fb"
+    },
+    {
+      "path": "components/RtsUnitsSunPriestess.tsx",
+      "bytes": 1870,
+      "sha256": "ed6653594de121c9aa0dd1c0b40312a03be750aafcdb4861ca52bef31628fb9c"
+    },
+    {
+      "path": "components/RtsUnitsBlowgunHunter.tsx",
+      "bytes": 1887,
+      "sha256": "9122975f75a7e6a21451b65959872811b4cfc5b766da4c3c23c8b23f326d997b"
+    },
+    {
+      "path": "components/RtsUnitsAngelApprentice.tsx",
+      "bytes": 1927,
+      "sha256": "20c22a7a48803e39ad17e49a9482646e216447e77e6f6717c370314d2a416101"
+    },
+    {
+      "path": "components/RtsUnitsGateWarden.tsx",
+      "bytes": 1842,
+      "sha256": "12266f41480f2aa75272aa0b604ce49580672832a26a66f5939120abd69ec342"
+    },
+    {
+      "path": "components/RtsUnitsRingThrower.tsx",
+      "bytes": 1859,
+      "sha256": "1ca5afd4225786cede381a17326f3b52bd5bb6c3cff2aa886b13f0f7bc594601"
+    },
+    {
+      "path": "components/RtsUnitsLightbearer.tsx",
+      "bytes": 1853,
+      "sha256": "ba391c1dc66c3a211f8e4ba7b2b985c94bf13334bfd327d51ddd584890238471"
+    },
+    {
+      "path": "components/RtsUnitsHeraldTrumpeter.tsx",
+      "bytes": 1927,
+      "sha256": "804fb92c26643b3d0bc6155e34ffe801a144ddc988929f57dca56cc473ee8ebc"
+    },
+    {
+      "path": "components/RtsUnitsMarbleColossus.tsx",
+      "bytes": 1910,
+      "sha256": "8b95132d469a7f45a8190d94791f4f1b1725eeabf03178f8a7df46a6598580a0"
+    },
+    {
+      "path": "components/RtsUnitsPegasusKnight.tsx",
+      "bytes": 1893,
+      "sha256": "8a44adbd949f6dc079922bf8d9ca7ca08aea0922bd274b16ad39edd36499d49c"
+    },
+    {
+      "path": "components/RtsUnitsArchangel.tsx",
+      "bytes": 1819,
+      "sha256": "7346031ed699473ec54d49df2696a4bfd97d1ed2d73ca2097ad98c7653f57a55"
+    },
+    {
+      "path": "components/RtsUnitsScaleOracle.tsx",
+      "bytes": 1859,
+      "sha256": "b5ea24da1991c8245442b5b0f3e4da6236a9c57a58f837e614f5a04d1a744750"
+    },
+    {
+      "path": "components/RtsUnitsAvenger.tsx",
+      "bytes": 1785,
+      "sha256": "cddcc46a9338206b0ff1ea783c21e03c460ef7bd8332673fb3618f46bec8254c"
+    },
+    {
+      "path": "preview/showroom.html",
+      "bytes": 595970,
+      "sha256": "b7e2f6e39bbbdfc6fe45e7e7f47cae130f4366200914e45bfd13d6c07c8f9cd4"
+    },
+    {
+      "path": "preview/showroom.data.js",
+      "bytes": 76600992,
+      "sha256": "85ffb915c309d3fa8f87472719ecbe85b4811e1b654a68a853ca982f260c8c38"
+    },
+    {
+      "path": "palettes.json",
+      "bytes": 10524,
+      "sha256": "61389b8219d5c61adf9dd05ffa701bf5b6729e2974fc736c78ffcb7c223ed277"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4649,
+      "sha256": "65cfd66d6fa7eb65ca09b9be58fdbd7d5439d07a79de3f065cc1e2d66a364504"
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1311,
+      "sha256": "c105e2067f3f031bca080d2daca533f5efa0a3ec340bf5138ebb7777b98300cf"
+    }
+  ],
+  "rigs": [
+    {
+      "file": "rts-units-footman.glb",
+      "bones": 22,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 3.8
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.62
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.2
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.1
+        },
+        {
+          "clip": "ShieldBash",
+          "seconds": 1
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.26
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 2.4
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.4
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.3
+        },
+        {
+          "clip": "Death2",
+          "seconds": 2.2
+        },
+        {
+          "clip": "Victory",
+          "seconds": 2.4
+        }
+      ]
+    },
+    {
+      "file": "rts-units-peasant.glb",
+      "bones": 42,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.4
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.1
+        },
+        {
+          "clip": "Run",
+          "seconds": 1.12
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.9
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.7
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.15
+        },
+        {
+          "clip": "Work1",
+          "seconds": 2.4
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.44
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 2.8
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.72
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.9
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3
+        },
+        {
+          "clip": "Work2",
+          "seconds": 2.4
+        },
+        {
+          "clip": "Carry",
+          "seconds": 1.32
+        }
+      ]
+    },
+    {
+      "file": "rts-units-archer.glb",
+      "bones": 24,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 3.6
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.8
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.54
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.56
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.64
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 0.96
+        },
+        {
+          "clip": "Volley",
+          "seconds": 2.4
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.3
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 2.2
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.36
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.56
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2
+        },
+        {
+          "clip": "Death2",
+          "seconds": 2.7
+        },
+        {
+          "clip": "Victory",
+          "seconds": 2.5
+        }
+      ]
+    },
+    {
+      "file": "rts-units-crossbowman.glb",
+      "bones": 31,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.8
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 3.6
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.16
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.72
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 2
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 2.6
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.3
+        },
+        {
+          "clip": "Reload",
+          "seconds": 4
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.84
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 2.8
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.9
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.82
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.5
+        },
+        {
+          "clip": "Death2",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Victory",
+          "seconds": 2.9
+        }
+      ]
+    },
+    {
+      "file": "rts-units-halberdier.glb",
+      "bones": 22,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 7.2
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.6
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.2
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.72
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.8
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.7
+        },
+        {
+          "clip": "Brace",
+          "seconds": 2.4
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.44
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 2.6
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.54
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.7
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.5
+        },
+        {
+          "clip": "Death2",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3
+        }
+      ]
+    },
+    {
+      "file": "rts-units-priest.glb",
+      "bones": 22,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 7.6
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.6
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.3
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.56
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.15
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Cast1",
+          "seconds": 2.7
+        },
+        {
+          "clip": "Cast2",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.46
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 2.8
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3
+        },
+        {
+          "clip": "Death2",
+          "seconds": 2.7
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.4
+        }
+      ]
+    },
+    {
+      "file": "rts-units-mage.glb",
+      "bones": 22,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.6
+        },
+        {
+          "clip": "Walk",
+          "seconds": 0.96
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.56
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.3
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.1
+        },
+        {
+          "clip": "Cast1",
+          "seconds": 2.4
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.42
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 2.6
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.5
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.82
+        },
+        {
+          "clip": "Death1",
+          "seconds": 1.9
+        },
+        {
+          "clip": "Death2",
+          "seconds": 2.3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.1
+        }
+      ]
+    },
+    {
+      "file": "rts-units-armored-giant.glb",
+      "bones": 24,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 8.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.92
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 3.4
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 2.7
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.9
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.7
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.6
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.85
+        },
+        {
+          "clip": "Hit",
+          "seconds": 1.1
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3.7
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.9
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.8
+        }
+      ]
+    },
+    {
+      "file": "rts-units-ogre-mercenary.glb",
+      "bones": 24,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 8.8
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5.6
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.9
+        },
+        {
+          "clip": "Run",
+          "seconds": 1
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 2.5
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 2.2
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.9
+        },
+        {
+          "clip": "Taunt",
+          "seconds": 3.8
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.6
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.4
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Hit",
+          "seconds": 1
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3.3
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.8
+        }
+      ]
+    },
+    {
+      "file": "rts-units-lord-commander.glb",
+      "bones": 24,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.8
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.2
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.62
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.05
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.25
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.55
+        },
+        {
+          "clip": "ShieldBash",
+          "seconds": 1.1
+        },
+        {
+          "clip": "Command",
+          "seconds": 3
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.34
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 2.8
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.46
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.72
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.7
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3
+        }
+      ]
+    },
+    {
+      "file": "rts-units-paladin.glb",
+      "bones": 24,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 7
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5.2
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.24
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.74
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.8
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.5
+        },
+        {
+          "clip": "ShieldBash",
+          "seconds": 1.2
+        },
+        {
+          "clip": "Cast1",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.9
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.9
+        },
+        {
+          "clip": "Death2",
+          "seconds": 2.9
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.2
+        }
+      ]
+    },
+    {
+      "file": "rts-units-archmage.glb",
+      "bones": 23,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 8
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5.4
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.9
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 2.3
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 2.6
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 2
+        },
+        {
+          "clip": "Cast1",
+          "seconds": 3.8
+        },
+        {
+          "clip": "Cast2",
+          "seconds": 4.4
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.56
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 4
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.66
+        },
+        {
+          "clip": "Hit",
+          "seconds": 1
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3.2
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.8
+        },
+        {
+          "clip": "Victory",
+          "seconds": 4.4
+        }
+      ]
+    },
+    {
+      "file": "rts-units-ranger.glb",
+      "bones": 26,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.8
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.5
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 2
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Aim",
+          "seconds": 2.8
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.42
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 2.6
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.52
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.62
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.5
+        },
+        {
+          "clip": "Death2",
+          "seconds": 2.7
+        },
+        {
+          "clip": "Victory",
+          "seconds": 2.8
+        }
+      ]
+    },
+    {
+      "file": "rts-units-banner-bearer.glb",
+      "bones": 25,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.6
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.2
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.56
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.4
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.1
+        },
+        {
+          "clip": "Rally",
+          "seconds": 3
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.44
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 2.6
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.56
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.66
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.9
+        },
+        {
+          "clip": "Death2",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3
+        }
+      ]
+    },
+    {
+      "file": "rts-units-knight-mounted.glb",
+      "bones": 45,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.8
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.25
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.62
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.4
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.3
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Rear",
+          "seconds": 2.4
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.55
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 2.8
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.7
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3
+        }
+      ]
+    },
+    {
+      "file": "rts-units-horse-archer.glb",
+      "bones": 43,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 5.6
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.2
+        },
+        {
+          "clip": "Walk",
+          "seconds": 0.92
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.46
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.8
+        },
+        {
+          "clip": "Kick",
+          "seconds": 1.5
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.4
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 2.4
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.5
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.65
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.6
+        },
+        {
+          "clip": "Death2",
+          "seconds": 2.6
+        },
+        {
+          "clip": "Victory",
+          "seconds": 2.4
+        }
+      ]
+    },
+    {
+      "file": "rts-units-orc-grunt.glb",
+      "bones": 24,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.6
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.16
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.68
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.7
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.56
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.7
+        },
+        {
+          "clip": "Roar",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.55
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.6
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.7
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.9
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.9
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.1
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.3
+        }
+      ]
+    },
+    {
+      "file": "rts-units-goblin-porter.glb",
+      "bones": 28,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.4
+        },
+        {
+          "clip": "Walk",
+          "seconds": 0.72
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.44
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.7
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.3
+        },
+        {
+          "clip": "Work1",
+          "seconds": 2.4
+        },
+        {
+          "clip": "Work2",
+          "seconds": 2.2
+        },
+        {
+          "clip": "Carry",
+          "seconds": 1.24
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3
+        }
+      ]
+    },
+    {
+      "file": "rts-units-axe-thrower.glb",
+      "bones": 25,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.4
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.56
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.3
+        },
+        {
+          "clip": "Taunt",
+          "seconds": 3.4
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.2
+        }
+      ]
+    },
+    {
+      "file": "rts-units-orc-shaman.glb",
+      "bones": 26,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 7.2
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.6
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.4
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.74
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.9
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.8
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.7
+        },
+        {
+          "clip": "Cast1",
+          "seconds": 3.4
+        },
+        {
+          "clip": "Cast2",
+          "seconds": 3.6
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.4
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.7
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.9
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.2
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.4
+        }
+      ]
+    },
+    {
+      "file": "rts-units-war-drummer.glb",
+      "bones": 26,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.4
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.2
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.72
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.7
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Drum",
+          "seconds": 2.4
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.55
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.4
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.7
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.9
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.2
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.6
+        }
+      ]
+    },
+    {
+      "file": "rts-units-orc-brute.glb",
+      "bones": 29,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 7.2
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.4
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 3
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Slam",
+          "seconds": 4.4
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.6
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.6
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.7
+        },
+        {
+          "clip": "Hit",
+          "seconds": 1
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3.4
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.6
+        },
+        {
+          "clip": "Victory",
+          "seconds": 4
+        }
+      ]
+    },
+    {
+      "file": "rts-units-boar-rider.glb",
+      "bones": 41,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.4
+        },
+        {
+          "clip": "Walk",
+          "seconds": 0.64
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.46
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.7
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.8
+        },
+        {
+          "clip": "Gore",
+          "seconds": 2.4
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3
+        }
+      ]
+    },
+    {
+      "file": "rts-units-orc-warlord.glb",
+      "bones": 28,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5.2
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.3
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.74
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.9
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.8
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.8
+        },
+        {
+          "clip": "Command",
+          "seconds": 3.6
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.6
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.7
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.9
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.2
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.6
+        }
+      ]
+    },
+    {
+      "file": "rts-units-orc-seer.glb",
+      "bones": 27,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 7.6
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5.2
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.64
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.85
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.65
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.55
+        },
+        {
+          "clip": "Cast1",
+          "seconds": 3.1
+        },
+        {
+          "clip": "Cast2",
+          "seconds": 4.3
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.4
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.7
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.95
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3.2
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.7
+        }
+      ]
+    },
+    {
+      "file": "rts-units-orc-blademaster.glb",
+      "bones": 27,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.6
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.1
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.62
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.7
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Whirl",
+          "seconds": 2.3
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.6
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.7
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.9
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.9
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.4
+        }
+      ]
+    },
+    {
+      "file": "rts-units-dwarf-miner.glb",
+      "bones": 26,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5
+        },
+        {
+          "clip": "Walk",
+          "seconds": 0.92
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.56
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.4
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.3
+        },
+        {
+          "clip": "Work1",
+          "seconds": 2.4
+        },
+        {
+          "clip": "Work2",
+          "seconds": 2.4
+        },
+        {
+          "clip": "Carry",
+          "seconds": 1.3
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.4
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.64
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.7
+        },
+        {
+          "clip": "Death2",
+          "seconds": 2.9
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.4
+        }
+      ]
+    },
+    {
+      "file": "rts-units-dwarf-shieldbearer.glb",
+      "bones": 23,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.2
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5
+        },
+        {
+          "clip": "Walk",
+          "seconds": 0.92
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.56
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.56
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.44
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.56
+        },
+        {
+          "clip": "ShieldBash",
+          "seconds": 1.3
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.4
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.64
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.7
+        },
+        {
+          "clip": "Death2",
+          "seconds": 2.9
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.4
+        }
+      ]
+    },
+    {
+      "file": "rts-units-dwarf-musketeer.glb",
+      "bones": 24,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5.2
+        },
+        {
+          "clip": "Walk",
+          "seconds": 0.96
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.58
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.9
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 2.3
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.56
+        },
+        {
+          "clip": "Reload",
+          "seconds": 4.2
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.4
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.64
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.4
+        }
+      ]
+    },
+    {
+      "file": "rts-units-rune-priest.glb",
+      "bones": 24,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 7.2
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.1
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.4
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.9
+        },
+        {
+          "clip": "Cast1",
+          "seconds": 2.7
+        },
+        {
+          "clip": "Cast2",
+          "seconds": 3.3
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.66
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.84
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Death2",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.8
+        }
+      ]
+    },
+    {
+      "file": "rts-units-dwarf-engineer.glb",
+      "bones": 24,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5.6
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.04
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.62
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.7
+        },
+        {
+          "clip": "Repair",
+          "seconds": 3.8
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.6
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.64
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.9
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.6
+        }
+      ]
+    },
+    {
+      "file": "rts-units-steam-golem.glb",
+      "bones": 25,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5.2
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.9
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.8
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 2
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.9
+        },
+        {
+          "clip": "Slam",
+          "seconds": 3
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.66
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.6
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.74
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.96
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3.4
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.6
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.8
+        }
+      ]
+    },
+    {
+      "file": "rts-units-ram-rider.glb",
+      "bones": 39,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.6
+        },
+        {
+          "clip": "Walk",
+          "seconds": 0.76
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.5
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.4
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.7
+        },
+        {
+          "clip": "Butt",
+          "seconds": 2.4
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3
+        }
+      ]
+    },
+    {
+      "file": "rts-units-dwarf-thane.glb",
+      "bones": 25,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.6
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5.6
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.04
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.7
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.64
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Command",
+          "seconds": 3.6
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.6
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.66
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.86
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.1
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.6
+        }
+      ]
+    },
+    {
+      "file": "rts-units-thunder-warden.glb",
+      "bones": 25,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5.6
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.04
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 2
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.8
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 2.2
+        },
+        {
+          "clip": "Cast1",
+          "seconds": 3
+        },
+        {
+          "clip": "Cast2",
+          "seconds": 2.5
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.66
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.4
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.76
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.84
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.2
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.7
+        }
+      ]
+    },
+    {
+      "file": "rts-units-demolition-master.glb",
+      "bones": 26,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5.4
+        },
+        {
+          "clip": "Walk",
+          "seconds": 0.96
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.52
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.56
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.8
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.36
+        },
+        {
+          "clip": "Bomb",
+          "seconds": 2.1
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.4
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.64
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.84
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.5
+        }
+      ]
+    },
+    {
+      "file": "rts-units-gravedigger.glb",
+      "bones": 26,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.3
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.84
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.7
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.4
+        },
+        {
+          "clip": "Work1",
+          "seconds": 2.6
+        },
+        {
+          "clip": "Work2",
+          "seconds": 2.4
+        },
+        {
+          "clip": "Carry",
+          "seconds": 1.5
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.9
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.2
+        }
+      ]
+    },
+    {
+      "file": "rts-units-skeleton-warrior.glb",
+      "bones": 26,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5.2
+        },
+        {
+          "clip": "Walk",
+          "seconds": 0.96
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.3
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.25
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.2
+        },
+        {
+          "clip": "ShieldBash",
+          "seconds": 1.2
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.45
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.55
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.75
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.6
+        },
+        {
+          "clip": "Death2",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.2
+        }
+      ]
+    },
+    {
+      "file": "rts-units-bone-archer.glb",
+      "bones": 26,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5.2
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.7
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 2
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.2
+        },
+        {
+          "clip": "Volley",
+          "seconds": 2.6
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.42
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.5
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.75
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.6
+        },
+        {
+          "clip": "Death2",
+          "seconds": 2.6
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.2
+        }
+      ]
+    },
+    {
+      "file": "rts-units-necromancer.glb",
+      "bones": 25,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.8
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5.6
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.04
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.64
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.3
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.3
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.7
+        },
+        {
+          "clip": "Cast1",
+          "seconds": 3.2
+        },
+        {
+          "clip": "Cast2",
+          "seconds": 3
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.45
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.4
+        }
+      ]
+    },
+    {
+      "file": "rts-units-mourner.glb",
+      "bones": 34,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5.6
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.96
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.2
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.2
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.4
+        },
+        {
+          "clip": "Cast1",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Cast2",
+          "seconds": 2.6
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.45
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.55
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.7
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3.2
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.4
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.4
+        }
+      ]
+    },
+    {
+      "file": "rts-units-bone-golem.glb",
+      "bones": 25,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 7
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 6
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.7
+        },
+        {
+          "clip": "Run",
+          "seconds": 1
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 2.6
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 2
+        },
+        {
+          "clip": "Slam",
+          "seconds": 3.8
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.8
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.6
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Hit",
+          "seconds": 1.1
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3.4
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.6
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.6
+        }
+      ]
+    },
+    {
+      "file": "rts-units-bone-rider.glb",
+      "bones": 49,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.56
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.4
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Rear",
+          "seconds": 2.2
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.45
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.5
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.7
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Death2",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3
+        }
+      ]
+    },
+    {
+      "file": "rts-units-lich-king.glb",
+      "bones": 23,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 8
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 6
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.3
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.76
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.8
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 2.2
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.7
+        },
+        {
+          "clip": "Cast1",
+          "seconds": 3.2
+        },
+        {
+          "clip": "Cast2",
+          "seconds": 3.8
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.9
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.2
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.8
+        }
+      ]
+    },
+    {
+      "file": "rts-units-death-knight.glb",
+      "bones": 25,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 7
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 6
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.84
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 2
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 2
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.8
+        },
+        {
+          "clip": "Command",
+          "seconds": 3.6
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.9
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3.2
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.4
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.4
+        }
+      ]
+    },
+    {
+      "file": "rts-units-plague-doctor.glb",
+      "bones": 26,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.04
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.25
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.1
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.3
+        },
+        {
+          "clip": "Cast1",
+          "seconds": 2
+        },
+        {
+          "clip": "Cast2",
+          "seconds": 3
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.4
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.5
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.7
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.6
+        },
+        {
+          "clip": "Death2",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.2
+        }
+      ]
+    },
+    {
+      "file": "rts-units-imp-stoker.glb",
+      "bones": 25,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 4.8
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 3.8
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.06
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.64
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.1
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.35
+        },
+        {
+          "clip": "Stoke",
+          "seconds": 2.6
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.55
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 1.8
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.62
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Death1",
+          "seconds": 1.8
+        },
+        {
+          "clip": "Death2",
+          "seconds": 1.9
+        },
+        {
+          "clip": "Victory",
+          "seconds": 2.3
+        }
+      ]
+    },
+    {
+      "file": "rts-units-demon-legionary.glb",
+      "bones": 26,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.6
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.6
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.2
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.66
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.7
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.66
+        },
+        {
+          "clip": "ShieldBash",
+          "seconds": 1.9
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.55
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.6
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.7
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.9
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.9
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.1
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.4
+        }
+      ]
+    },
+    {
+      "file": "rts-units-spine-hurler.glb",
+      "bones": 27,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.4
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.1
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.62
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.7
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.3
+        },
+        {
+          "clip": "Volley",
+          "seconds": 2.2
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.2
+        }
+      ]
+    },
+    {
+      "file": "rts-units-cultist-summoner.glb",
+      "bones": 25,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5.2
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.66
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.1
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.2
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Cast1",
+          "seconds": 3
+        },
+        {
+          "clip": "Cast2",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.4
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.5
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.7
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.6
+        },
+        {
+          "clip": "Death2",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.2
+        }
+      ]
+    },
+    {
+      "file": "rts-units-censer-bearer.glb",
+      "bones": 35,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.3
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.9
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.8
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Cast1",
+          "seconds": 3.6
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.6
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.7
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.9
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.2
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.4
+        }
+      ]
+    },
+    {
+      "file": "rts-units-magma-colossus.glb",
+      "bones": 30,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 7
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5.6
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.8
+        },
+        {
+          "clip": "Run",
+          "seconds": 1.1
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 2.3
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 2.6
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 2
+        },
+        {
+          "clip": "Slam",
+          "seconds": 3.6
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.6
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.6
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.7
+        },
+        {
+          "clip": "Hit",
+          "seconds": 1
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3.4
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.6
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.6
+        }
+      ]
+    },
+    {
+      "file": "rts-units-nightmare-rider.glb",
+      "bones": 46,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.1
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.58
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.3
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Rear",
+          "seconds": 2.3
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.45
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.5
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.7
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Death2",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3
+        }
+      ]
+    },
+    {
+      "file": "rts-units-ash-duke.glb",
+      "bones": 32,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 7
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5.6
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.3
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.72
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 2
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.9
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.8
+        },
+        {
+          "clip": "Command",
+          "seconds": 3.6
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.9
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3.4
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.6
+        }
+      ]
+    },
+    {
+      "file": "rts-units-whisper-matron.glb",
+      "bones": 24,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 7.2
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5.8
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.2
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.7
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.4
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.4
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.75
+        },
+        {
+          "clip": "Cast1",
+          "seconds": 3
+        },
+        {
+          "clip": "Cast2",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.45
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.85
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.6
+        }
+      ]
+    },
+    {
+      "file": "rts-units-abyss-executioner.glb",
+      "bones": 27,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 7
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5.4
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.3
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.74
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.8
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.8
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.9
+        },
+        {
+          "clip": "Execute",
+          "seconds": 2.6
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.6
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.7
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.9
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.2
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.4
+        }
+      ]
+    },
+    {
+      "file": "rts-units-elf-forester.glb",
+      "bones": 25,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.8
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.64
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.45
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Work1",
+          "seconds": 2.4
+        },
+        {
+          "clip": "Work2",
+          "seconds": 2.6
+        },
+        {
+          "clip": "Carry",
+          "seconds": 1.4
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.9
+        },
+        {
+          "clip": "Death2",
+          "seconds": 2.6
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3
+        }
+      ]
+    },
+    {
+      "file": "rts-units-grove-warden.glb",
+      "bones": 25,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.6
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.62
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.45
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.6
+        },
+        {
+          "clip": "ShieldBash",
+          "seconds": 1.8
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.4
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.2
+        }
+      ]
+    },
+    {
+      "file": "rts-units-antler-archer.glb",
+      "bones": 27,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.4
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.8
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1
+        },
+        {
+          "clip": "Volley",
+          "seconds": 2.5
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.32
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 2.2
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.4
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.1
+        },
+        {
+          "clip": "Death2",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Victory",
+          "seconds": 2.6
+        }
+      ]
+    },
+    {
+      "file": "rts-units-elf-druid.glb",
+      "bones": 24,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 7
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.2
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.72
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.4
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Cast1",
+          "seconds": 2.6
+        },
+        {
+          "clip": "Cast2",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3
+        }
+      ]
+    },
+    {
+      "file": "rts-units-wind-harpist.glb",
+      "bones": 24,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.6
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.64
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.4
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Cast1",
+          "seconds": 3
+        },
+        {
+          "clip": "Cast2",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Play",
+          "seconds": 4
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.2
+        }
+      ]
+    },
+    {
+      "file": "rts-units-treant.glb",
+      "bones": 21,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 7
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 6.2
+        },
+        {
+          "clip": "Walk",
+          "seconds": 2
+        },
+        {
+          "clip": "Run",
+          "seconds": 1.1
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 2.3
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 2.4
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 2.1
+        },
+        {
+          "clip": "Slam",
+          "seconds": 3.5
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.7
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.6
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Hit",
+          "seconds": 1
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3.6
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.8
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.6
+        }
+      ]
+    },
+    {
+      "file": "rts-units-stag-rider.glb",
+      "bones": 44,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.4
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.56
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.9
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.55
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.7
+        },
+        {
+          "clip": "Rear",
+          "seconds": 2.4
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.45
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 2.6
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.5
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.7
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Death2",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Victory",
+          "seconds": 2.6
+        }
+      ]
+    },
+    {
+      "file": "rts-units-grove-lord.glb",
+      "bones": 25,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5.6
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.1
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.66
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.7
+        },
+        {
+          "clip": "Command",
+          "seconds": 3.4
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.9
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.1
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.2
+        }
+      ]
+    },
+    {
+      "file": "rts-units-leaf-seer.glb",
+      "bones": 25,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 7.2
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5.6
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.1
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.72
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.7
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.9
+        },
+        {
+          "clip": "Cast1",
+          "seconds": 3.6
+        },
+        {
+          "clip": "Cast2",
+          "seconds": 4.2
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.6
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.4
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.4
+        }
+      ]
+    },
+    {
+      "file": "rts-units-blade-dancer.glb",
+      "bones": 26,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.6
+        },
+        {
+          "clip": "Walk",
+          "seconds": 0.96
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.8
+        },
+        {
+          "clip": "Whirl",
+          "seconds": 2.3
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.4
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.4
+        }
+      ]
+    },
+    {
+      "file": "rts-units-scale-warrior.glb",
+      "bones": 28,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.4
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.1
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.62
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.7
+        },
+        {
+          "clip": "ShieldBash",
+          "seconds": 1.8
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.4
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.85
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.3
+        }
+      ]
+    },
+    {
+      "file": "rts-units-reed-gatherer.glb",
+      "bones": 30,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.6
+        },
+        {
+          "clip": "Walk",
+          "seconds": 0.9
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.5
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.4
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Work1",
+          "seconds": 2.4
+        },
+        {
+          "clip": "Work2",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Carry",
+          "seconds": 1.3
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3
+        }
+      ]
+    },
+    {
+      "file": "rts-units-dart-thrower.glb",
+      "bones": 30,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.6
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.05
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.62
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.7
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.4
+        },
+        {
+          "clip": "Volley",
+          "seconds": 2.8
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.2
+        }
+      ]
+    },
+    {
+      "file": "rts-units-chameleon-shaman.glb",
+      "bones": 31,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.9
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.7
+        },
+        {
+          "clip": "Cast1",
+          "seconds": 3.2
+        },
+        {
+          "clip": "Cast2",
+          "seconds": 3.6
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.4
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.9
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.9
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.1
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.4
+        }
+      ]
+    },
+    {
+      "file": "rts-units-totem-keeper.glb",
+      "bones": 29,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.8
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.15
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.66
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Cast1",
+          "seconds": 2.6
+        },
+        {
+          "clip": "Cast2",
+          "seconds": 2.8
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.4
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.85
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3
+        },
+        {
+          "clip": "Death2",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.2
+        }
+      ]
+    },
+    {
+      "file": "rts-units-swamp-bulwark.glb",
+      "bones": 28,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.8
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5.2
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.9
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 2.1
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 2
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.9
+        },
+        {
+          "clip": "Slam",
+          "seconds": 3
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.6
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.6
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.7
+        },
+        {
+          "clip": "Hit",
+          "seconds": 1
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3.2
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.4
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.8
+        }
+      ]
+    },
+    {
+      "file": "rts-units-runner-rider.glb",
+      "bones": 51,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.6
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.1
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.52
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.7
+        },
+        {
+          "clip": "Rear",
+          "seconds": 2.4
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.45
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 2.6
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.55
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.75
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 2.8
+        }
+      ]
+    },
+    {
+      "file": "rts-units-feathered-chief.glb",
+      "bones": 30,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5.2
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.2
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.7
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.9
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.8
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.8
+        },
+        {
+          "clip": "Command",
+          "seconds": 3.6
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.6
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.7
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.9
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.9
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.1
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.6
+        }
+      ]
+    },
+    {
+      "file": "rts-units-sun-priestess.glb",
+      "bones": 27,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 7.2
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5.8
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.2
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.72
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.7
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.9
+        },
+        {
+          "clip": "Cast1",
+          "seconds": 3.6
+        },
+        {
+          "clip": "Cast2",
+          "seconds": 4.2
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.6
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.4
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.4
+        }
+      ]
+    },
+    {
+      "file": "rts-units-blowgun-hunter.glb",
+      "bones": 30,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.8
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.3
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.3
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Snipe",
+          "seconds": 3
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.85
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.2
+        }
+      ]
+    },
+    {
+      "file": "rts-units-angel-apprentice.glb",
+      "bones": 28,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 5.2
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.8
+        },
+        {
+          "clip": "Walk",
+          "seconds": 0.78
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.5
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.05
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.35
+        },
+        {
+          "clip": "WingHop",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Work1",
+          "seconds": 2
+        },
+        {
+          "clip": "Work2",
+          "seconds": 2.4
+        },
+        {
+          "clip": "Carry",
+          "seconds": 0.9
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.45
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.5
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.7
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.6
+        },
+        {
+          "clip": "Death2",
+          "seconds": 2.6
+        },
+        {
+          "clip": "Victory",
+          "seconds": 2.6
+        }
+      ]
+    },
+    {
+      "file": "rts-units-gate-warden.glb",
+      "bones": 26,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.6
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.8
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.12
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.7
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.7
+        },
+        {
+          "clip": "ShieldBash",
+          "seconds": 1.8
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.55
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.6
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.65
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.9
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.1
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.3
+        }
+      ]
+    },
+    {
+      "file": "rts-units-ring-thrower.glb",
+      "bones": 27,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.6
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 4.8
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.66
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.85
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.8
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Volley",
+          "seconds": 3.04
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.6
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.3
+        }
+      ]
+    },
+    {
+      "file": "rts-units-lightbearer.glb",
+      "bones": 25,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 7
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.2
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.72
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.4
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Cast1",
+          "seconds": 2.6
+        },
+        {
+          "clip": "Cast2",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3
+        }
+      ]
+    },
+    {
+      "file": "rts-units-herald-trumpeter.glb",
+      "bones": 28,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5.4
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.12
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.7
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.6
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.9
+        },
+        {
+          "clip": "Rally",
+          "seconds": 3.9
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.55
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.4
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.65
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.85
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.9
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.1
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.6
+        }
+      ]
+    },
+    {
+      "file": "rts-units-marble-colossus.glb",
+      "bones": 27,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 7.6
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 6.4
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.96
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 2.7
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 2.5
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 2.3
+        },
+        {
+          "clip": "Slam",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.7
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.8
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.8
+        },
+        {
+          "clip": "Hit",
+          "seconds": 1
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3.2
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.4
+        },
+        {
+          "clip": "Victory",
+          "seconds": 4
+        }
+      ]
+    },
+    {
+      "file": "rts-units-pegasus-knight.glb",
+      "bones": 53,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 6
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.04
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.64
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.5
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.4
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.7
+        },
+        {
+          "clip": "Gust",
+          "seconds": 2.4
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.5
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.55
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.75
+        },
+        {
+          "clip": "Death1",
+          "seconds": 2.8
+        },
+        {
+          "clip": "Death2",
+          "seconds": 2.9
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.2
+        }
+      ]
+    },
+    {
+      "file": "rts-units-archangel.glb",
+      "bones": 32,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 7
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5.4
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.2
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.72
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 2.06
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 2
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.8
+        },
+        {
+          "clip": "Command",
+          "seconds": 4
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.6
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.4
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.65
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.9
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3.2
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.6
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.6
+        }
+      ]
+    },
+    {
+      "file": "rts-units-scale-oracle.glb",
+      "bones": 29,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 7.6
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5.6
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.3
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.78
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.8
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 1.9
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.7
+        },
+        {
+          "clip": "Cast1",
+          "seconds": 3.4
+        },
+        {
+          "clip": "Cast2",
+          "seconds": 3.6
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.55
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.2
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.6
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.9
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.3
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.8
+        }
+      ]
+    },
+    {
+      "file": "rts-units-avenger.glb",
+      "bones": 35,
+      "clips": [
+        {
+          "clip": "Idle1",
+          "seconds": 7.2
+        },
+        {
+          "clip": "Idle2",
+          "seconds": 5.2
+        },
+        {
+          "clip": "Walk",
+          "seconds": 1.2
+        },
+        {
+          "clip": "Run",
+          "seconds": 0.72
+        },
+        {
+          "clip": "Attack1",
+          "seconds": 1.8
+        },
+        {
+          "clip": "Attack2",
+          "seconds": 2
+        },
+        {
+          "clip": "Attack3",
+          "seconds": 1.7
+        },
+        {
+          "clip": "Whirl",
+          "seconds": 3.4
+        },
+        {
+          "clip": "DefendIn",
+          "seconds": 0.6
+        },
+        {
+          "clip": "DefendLoop",
+          "seconds": 3.6
+        },
+        {
+          "clip": "DefendOut",
+          "seconds": 0.65
+        },
+        {
+          "clip": "Hit",
+          "seconds": 0.85
+        },
+        {
+          "clip": "Death1",
+          "seconds": 3
+        },
+        {
+          "clip": "Death2",
+          "seconds": 3.2
+        },
+        {
+          "clip": "Victory",
+          "seconds": 3.6
+        }
+      ]
+    }
+  ]
+}
