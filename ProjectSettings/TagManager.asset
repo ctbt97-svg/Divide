@@ -11,11 +11,11 @@ TagManager:
   - 
   - Water
   - UI
-  - Ground
-  - Player
+  - 
+  - Camera
   - HexTiles
-  - 
-  - 
+  - Ground
+  - Units
   - 
   - 
   - 
